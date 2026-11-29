@@ -7,8 +7,9 @@ and verify this project.
   API on **2026-11-29**; star counts are a snapshot from that date and will change.
 * Publisher links (ISO, NIST, AICPA, CIS, AWS, CISA) are the canonical pages for each
   document. They are checked automatically by the `links` job in CI
-  ([`scripts/check_links.py`](scripts/check_links.py)); some publisher sites block
-  automated requests, so a failure there means "check by hand", not "broken".
+  ([`scripts/check_links.py`](scripts/check_links.py)). On 2026-11-29 every link
+  returned HTTP 200 except iso.org and cisa.gov, which block automated requests (HTTP
+  403) and were left as the canonical publisher URLs.
 
 ## 1. Frameworks
 

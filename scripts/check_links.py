@@ -39,7 +39,8 @@ def main() -> int:
         except requests.RequestException as exc:
             code = type(exc).__name__
         ok = isinstance(code, int) and code < 400
-        github = "github.com" in url
+        # only a definitive "gone" on GitHub is a hard failure; rate limits and 5xx are transient
+        github = "github.com" in url and code in (404, 410)
         tag = "ok  " if ok else ("FAIL" if github else "warn")
         print(f"{tag} {code} {url}")
         if not ok and github:

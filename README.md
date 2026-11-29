@@ -16,8 +16,10 @@ produces **charts and a ranked risk register** that tells you what to fix first.
 
 **See it:**
 
-* 🌐 **Published reports (GitHub Pages):** <https://filius-dei.github.io/ai-grc/>, with the
-  synthetic demo and a live self-assessment of this repository, refreshed weekly.
+* 🌐 **Published reports (GitHub Pages):** <https://filius-dei.github.io/AI-GRC/>, with the
+  synthetic demo and a live self-assessment of this repository, refreshed weekly. Every
+  scan run also attaches the full reports as a downloadable `grc-reports` artifact on the
+  [Actions page](https://github.com/Filius-Dei/AI-GRC/actions/workflows/grc-scan.yml).
 * 📄 **Demo report in the repository:** [`docs/demo/report.md`](docs/demo/report.md) ·
   [risk register CSV](docs/demo/risk_register.csv) · [full results JSON](docs/demo/results.json)
 
@@ -168,10 +170,13 @@ demand. It:
 1. restores the snapshot history from the `evidence` branch,
 2. collects live evidence from this repository with the workflow's `GITHUB_TOKEN`,
 3. builds the live report and the demo, and publishes both to GitHub Pages,
-4. commits the new snapshot to the `evidence` branch (keeping the latest 104).
+4. attaches the reports to the run as the `grc-reports` artifact,
+5. commits the new snapshot to the `evidence` branch (keeping the latest 104).
 
-Add an `ANTHROPIC_API_KEY` repository secret to enable the Claude narrative. To publish,
-set **Settings → Pages → Source** to **GitHub Actions**.
+Add an `ANTHROPIC_API_KEY` repository secret to enable the Claude narrative. To publish
+to GitHub Pages, set **Settings → Pages → Build and deployment → Source** to
+**GitHub Actions**; until then the workflow skips the Pages steps and still produces the
+artifact and the evidence history.
 
 ## Evidence checks at a glance
 
