@@ -1,0 +1,425 @@
+framework: SOC 2 (AICPA Trust Services Criteria)
+id: soc2_tsc_2017
+version: TSC 2017 with revised points of focus (2022)
+publisher: AICPA (American Institute of Certified Public Accountants)
+source_url: https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022
+text_notice: Criterion summaries are paraphrased by this project. The official criteria text is copyrighted by the AICPA.
+groups:
+- id: Security
+  name: Security (Common Criteria)
+- id: Availability
+  name: Availability
+- id: Confidentiality
+  name: Confidentiality
+- id: Processing Integrity
+  name: Processing Integrity
+- id: Privacy
+  name: Privacy
+categories:
+- id: CC1
+  name: Control Environment
+- id: CC2
+  name: Information and Communication
+- id: CC3
+  name: Risk Assessment
+- id: CC4
+  name: Monitoring Activities
+- id: CC5
+  name: Control Activities
+- id: CC6
+  name: Logical and Physical Access Controls
+- id: CC7
+  name: System Operations
+- id: CC8
+  name: Change Management
+- id: CC9
+  name: Risk Mitigation
+- id: A1
+  name: Availability
+- id: C1
+  name: Confidentiality
+- id: PI1
+  name: Processing Integrity
+- id: P1
+  name: 'Privacy: Notice'
+- id: P2
+  name: 'Privacy: Choice and Consent'
+- id: P3
+  name: 'Privacy: Collection'
+- id: P4
+  name: 'Privacy: Use, Retention and Disposal'
+- id: P5
+  name: 'Privacy: Access'
+- id: P6
+  name: 'Privacy: Disclosure and Notification'
+- id: P7
+  name: 'Privacy: Quality'
+- id: P8
+  name: 'Privacy: Monitoring and Enforcement'
+controls:
+- id: CC1.1
+  title: Demonstrates a commitment to integrity and ethical values
+  group: Security
+  group_name: Security (Common Criteria)
+  category: CC1
+  category_name: Control Environment
+- id: CC1.2
+  title: Board exercises independent oversight of internal control
+  group: Security
+  group_name: Security (Common Criteria)
+  category: CC1
+  category_name: Control Environment
+- id: CC1.3
+  title: Management establishes structures, reporting lines, authorities and responsibilities
+  group: Security
+  group_name: Security (Common Criteria)
+  category: CC1
+  category_name: Control Environment
+- id: CC1.4
+  title: Attracts, develops and retains competent individuals
+  group: Security
+  group_name: Security (Common Criteria)
+  category: CC1
+  category_name: Control Environment
+- id: CC1.5
+  title: Holds individuals accountable for internal control responsibilities
+  group: Security
+  group_name: Security (Common Criteria)
+  category: CC1
+  category_name: Control Environment
+- id: CC2.1
+  title: Obtains or generates and uses relevant, quality information
+  group: Security
+  group_name: Security (Common Criteria)
+  category: CC2
+  category_name: Information and Communication
+- id: CC2.2
+  title: Communicates internal control information internally
+  group: Security
+  group_name: Security (Common Criteria)
+  category: CC2
+  category_name: Information and Communication
+- id: CC2.3
+  title: Communicates with external parties about internal control matters
+  group: Security
+  group_name: Security (Common Criteria)
+  category: CC2
+  category_name: Information and Communication
+- id: CC3.1
+  title: Specifies objectives clearly enough to identify and assess risks
+  group: Security
+  group_name: Security (Common Criteria)
+  category: CC3
+  category_name: Risk Assessment
+- id: CC3.2
+  title: Identifies and analyzes risks to the achievement of objectives
+  group: Security
+  group_name: Security (Common Criteria)
+  category: CC3
+  category_name: Risk Assessment
+- id: CC3.3
+  title: Considers the potential for fraud when assessing risks
+  group: Security
+  group_name: Security (Common Criteria)
+  category: CC3
+  category_name: Risk Assessment
+- id: CC3.4
+  title: Identifies and assesses changes that could significantly affect internal control
+  group: Security
+  group_name: Security (Common Criteria)
+  category: CC3
+  category_name: Risk Assessment
+- id: CC4.1
+  title: Performs ongoing and/or separate evaluations of internal control
+  group: Security
+  group_name: Security (Common Criteria)
+  category: CC4
+  category_name: Monitoring Activities
+- id: CC4.2
+  title: Evaluates and communicates internal control deficiencies in a timely manner
+  group: Security
+  group_name: Security (Common Criteria)
+  category: CC4
+  category_name: Monitoring Activities
+- id: CC5.1
+  title: Selects and develops control activities that mitigate risks
+  group: Security
+  group_name: Security (Common Criteria)
+  category: CC5
+  category_name: Control Activities
+- id: CC5.2
+  title: Selects and develops general control activities over technology
+  group: Security
+  group_name: Security (Common Criteria)
+  category: CC5
+  category_name: Control Activities
+- id: CC5.3
+  title: Deploys control activities through policies and procedures
+  group: Security
+  group_name: Security (Common Criteria)
+  category: CC5
+  category_name: Control Activities
+- id: CC6.1
+  title: Implements logical access security software, infrastructure and architectures
+  group: Security
+  group_name: Security (Common Criteria)
+  category: CC6
+  category_name: Logical and Physical Access Controls
+- id: CC6.2
+  title: Registers and authorizes users before granting access; removes access when no longer authorized
+  group: Security
+  group_name: Security (Common Criteria)
+  category: CC6
+  category_name: Logical and Physical Access Controls
+- id: CC6.3
+  title: Authorizes, modifies or removes access based on roles, least privilege and segregation of duties
+  group: Security
+  group_name: Security (Common Criteria)
+  category: CC6
+  category_name: Logical and Physical Access Controls
+- id: CC6.4
+  title: Restricts physical access to facilities and protected information assets
+  group: Security
+  group_name: Security (Common Criteria)
+  category: CC6
+  category_name: Logical and Physical Access Controls
+- id: CC6.5
+  title: Removes protections from physical assets only after data can no longer be recovered
+  group: Security
+  group_name: Security (Common Criteria)
+  category: CC6
+  category_name: Logical and Physical Access Controls
+- id: CC6.6
+  title: Implements logical access measures against threats from outside system boundaries
+  group: Security
+  group_name: Security (Common Criteria)
+  category: CC6
+  category_name: Logical and Physical Access Controls
+- id: CC6.7
+  title: Restricts and protects the transmission, movement and removal of information
+  group: Security
+  group_name: Security (Common Criteria)
+  category: CC6
+  category_name: Logical and Physical Access Controls
+- id: CC6.8
+  title: Prevents or detects and acts on unauthorized or malicious software
+  group: Security
+  group_name: Security (Common Criteria)
+  category: CC6
+  category_name: Logical and Physical Access Controls
+- id: CC7.1
+  title: Uses detection and monitoring procedures to identify configuration changes and new vulnerabilities
+  group: Security
+  group_name: Security (Common Criteria)
+  category: CC7
+  category_name: System Operations
+- id: CC7.2
+  title: Monitors system components for anomalies indicative of malicious acts, disasters and errors
+  group: Security
+  group_name: Security (Common Criteria)
+  category: CC7
+  category_name: System Operations
+- id: CC7.3
+  title: Evaluates security events to determine whether they are security incidents
+  group: Security
+  group_name: Security (Common Criteria)
+  category: CC7
+  category_name: System Operations
+- id: CC7.4
+  title: Responds to security incidents through a defined incident response program
+  group: Security
+  group_name: Security (Common Criteria)
+  category: CC7
+  category_name: System Operations
+- id: CC7.5
+  title: Identifies, develops and implements activities to recover from security incidents
+  group: Security
+  group_name: Security (Common Criteria)
+  category: CC7
+  category_name: System Operations
+- id: CC8.1
+  title: Authorizes, designs, develops, tests, approves and implements changes
+  group: Security
+  group_name: Security (Common Criteria)
+  category: CC8
+  category_name: Change Management
+- id: CC9.1
+  title: Identifies, selects and develops risk mitigation for business disruptions
+  group: Security
+  group_name: Security (Common Criteria)
+  category: CC9
+  category_name: Risk Mitigation
+- id: CC9.2
+  title: Assesses and manages risks associated with vendors and business partners
+  group: Security
+  group_name: Security (Common Criteria)
+  category: CC9
+  category_name: Risk Mitigation
+- id: A1.1
+  title: Maintains, monitors and evaluates processing capacity to meet availability objectives
+  group: Availability
+  group_name: Availability
+  category: A1
+  category_name: Availability
+- id: A1.2
+  title: Manages environmental protections, backup processes and recovery infrastructure
+  group: Availability
+  group_name: Availability
+  category: A1
+  category_name: Availability
+- id: A1.3
+  title: Tests recovery plan procedures
+  group: Availability
+  group_name: Availability
+  category: A1
+  category_name: Availability
+- id: C1.1
+  title: Identifies and maintains confidential information
+  group: Confidentiality
+  group_name: Confidentiality
+  category: C1
+  category_name: Confidentiality
+- id: C1.2
+  title: Disposes of confidential information
+  group: Confidentiality
+  group_name: Confidentiality
+  category: C1
+  category_name: Confidentiality
+- id: PI1.1
+  title: Obtains and communicates relevant information about processing objectives and specifications
+  group: Processing Integrity
+  group_name: Processing Integrity
+  category: PI1
+  category_name: Processing Integrity
+- id: PI1.2
+  title: Implements policies and procedures over system inputs
+  group: Processing Integrity
+  group_name: Processing Integrity
+  category: PI1
+  category_name: Processing Integrity
+- id: PI1.3
+  title: Implements policies and procedures over system processing
+  group: Processing Integrity
+  group_name: Processing Integrity
+  category: PI1
+  category_name: Processing Integrity
+- id: PI1.4
+  title: Delivers outputs completely, accurately and timely
+  group: Processing Integrity
+  group_name: Processing Integrity
+  category: PI1
+  category_name: Processing Integrity
+- id: PI1.5
+  title: Stores inputs, items in processing and outputs completely, accurately and timely
+  group: Processing Integrity
+  group_name: Processing Integrity
+  category: PI1
+  category_name: Processing Integrity
+- id: P1.1
+  title: Provides notice to data subjects about privacy practices
+  group: Privacy
+  group_name: Privacy
+  category: P1
+  category_name: 'Privacy: Notice'
+- id: P2.1
+  title: Communicates choices and obtains consent for collection, use, retention, disclosure and disposal
+  group: Privacy
+  group_name: Privacy
+  category: P2
+  category_name: 'Privacy: Choice and Consent'
+- id: P3.1
+  title: Collects personal information consistent with privacy objectives
+  group: Privacy
+  group_name: Privacy
+  category: P3
+  category_name: 'Privacy: Collection'
+- id: P3.2
+  title: Obtains explicit consent where required
+  group: Privacy
+  group_name: Privacy
+  category: P3
+  category_name: 'Privacy: Collection'
+- id: P4.1
+  title: Limits use of personal information to identified purposes
+  group: Privacy
+  group_name: Privacy
+  category: P4
+  category_name: 'Privacy: Use, Retention and Disposal'
+- id: P4.2
+  title: Retains personal information consistent with privacy objectives
+  group: Privacy
+  group_name: Privacy
+  category: P4
+  category_name: 'Privacy: Use, Retention and Disposal'
+- id: P4.3
+  title: Securely disposes of personal information
+  group: Privacy
+  group_name: Privacy
+  category: P4
+  category_name: 'Privacy: Use, Retention and Disposal'
+- id: P5.1
+  title: Gives data subjects access to their personal information
+  group: Privacy
+  group_name: Privacy
+  category: P5
+  category_name: 'Privacy: Access'
+- id: P5.2
+  title: Corrects, amends or appends personal information on request
+  group: Privacy
+  group_name: Privacy
+  category: P5
+  category_name: 'Privacy: Access'
+- id: P6.1
+  title: Discloses personal information to third parties only with consent or as permitted
+  group: Privacy
+  group_name: Privacy
+  category: P6
+  category_name: 'Privacy: Disclosure and Notification'
+- id: P6.2
+  title: Keeps a record of authorized disclosures of personal information
+  group: Privacy
+  group_name: Privacy
+  category: P6
+  category_name: 'Privacy: Disclosure and Notification'
+- id: P6.3
+  title: Keeps a record of detected or reported unauthorized disclosures, including breaches
+  group: Privacy
+  group_name: Privacy
+  category: P6
+  category_name: 'Privacy: Disclosure and Notification'
+- id: P6.4
+  title: Obtains privacy commitments from vendors and third parties
+  group: Privacy
+  group_name: Privacy
+  category: P6
+  category_name: 'Privacy: Disclosure and Notification'
+- id: P6.5
+  title: Obtains commitments from vendors to report unauthorized disclosures
+  group: Privacy
+  group_name: Privacy
+  category: P6
+  category_name: 'Privacy: Disclosure and Notification'
+- id: P6.6
+  title: Notifies affected data subjects, regulators and others of breaches and incidents
+  group: Privacy
+  group_name: Privacy
+  category: P6
+  category_name: 'Privacy: Disclosure and Notification'
+- id: P6.7
+  title: Provides data subjects an accounting of personal information held and disclosed
+  group: Privacy
+  group_name: Privacy
+  category: P6
+  category_name: 'Privacy: Disclosure and Notification'
+- id: P7.1
+  title: Collects and maintains accurate, up-to-date, complete and relevant personal information
+  group: Privacy
+  group_name: Privacy
+  category: P7
+  category_name: 'Privacy: Quality'
+- id: P8.1
+  title: Receives, addresses, resolves and communicates privacy inquiries, complaints and disputes
+  group: Privacy
+  group_name: Privacy
+  category: P8
+  category_name: 'Privacy: Monitoring and Enforcement'

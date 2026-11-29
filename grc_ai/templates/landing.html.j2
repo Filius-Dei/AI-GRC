@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI GRC Reports</title>
+<meta name="description" content="Published GRC assessment reports for ISO/IEC 27001:2022, NIST CSF 2.0 and SOC 2.">
+<style>
+:root{--bg:#f7f7f5;--card:#fff;--text:#191919;--muted:#5f5f5f;--line:#e3e3e0;--accent:#257de0;--chip:#efefec;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121212;--card:#1d1d1d;--text:#efefef;--muted:#a3a3a3;--line:#333;--accent:#5aa2f0;--chip:#2a2a2a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121212;--card:#1d1d1d;--text:#efefef;--muted:#a3a3a3;--line:#333;--accent:#5aa2f0;--chip:#2a2a2a;color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:900px;margin:0 auto;padding:32px 16px 64px}
+h1{margin:0 0 6px;font-size:28px}a{color:var(--accent)}.muted{color:var(--muted)}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:14px 0;text-decoration:none;color:inherit}
+.card:hover{border-color:var(--accent)}.card h2{margin:0 0 4px;font-size:18px;color:var(--accent)}
+.chip{display:inline-block;background:var(--chip);border-radius:999px;padding:1px 9px;font-size:12px;font-weight:600;margin-right:6px}
+.row{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:8px;font-size:14px}
+</style>
+</head>
+<body><main>
+<h1>AI GRC Reports</h1>
+<p class="muted">Automated evidence assessments against ISO/IEC 27001:2022, NIST CSF 2.0 and SOC 2 (Trust Services Criteria), with a ranked risk register. Source code and methodology: <a href="https://github.com/Filius-Dei/ai-grc">github.com/Filius-Dei/ai-grc</a>.</p>
+{% for e in entries %}
+<a class="card" href="{{ e.href }}">
+  <h2>{{ e.org }}</h2>
+  <div>{% if e.synthetic %}<span class="chip">Synthetic demo data</span>{% else %}<span class="chip">Live evidence</span>{% endif %}<span class="muted">as of {{ e.as_of }} · {{ e.snapshots }} snapshot(s) · {{ e.risks }} open risk(s)</span></div>
+  <div class="row">{% for s in e.summary.values() %}<span><strong>{{ s.label }}</strong> {{ s.score|pct }} of {{ s.assessed }} assessed ({{ s.coverage|pct }} coverage)</span>{% endfor %}</div>
+</a>
+{% else %}<p>No reports yet.</p>{% endfor %}
+<p class="muted" style="font-size:13px">Automated readiness assessment only. Not an ISO/IEC 27001 certification or a SOC 2 attestation. ai-grc v{{ version }}.</p>
+</main></body></html>

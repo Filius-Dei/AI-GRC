@@ -1,0 +1,702 @@
+framework: NIST CSF 2.0
+id: nist_csf_2_0
+version: 2.0 (NIST CSWP 29, 26 Feb 2024)
+publisher: National Institute of Standards and Technology (NIST)
+source_url: https://doi.org/10.6028/NIST.CSWP.29
+text_notice: Subcategory text is from NIST CSWP 29 (a U.S. Government work, not subject to copyright in the United States).
+groups:
+- id: GV
+  name: GOVERN
+- id: ID
+  name: IDENTIFY
+- id: PR
+  name: PROTECT
+- id: DE
+  name: DETECT
+- id: RS
+  name: RESPOND
+- id: RC
+  name: RECOVER
+categories:
+- id: GV.OC
+  name: Organizational Context
+- id: GV.RM
+  name: Risk Management Strategy
+- id: GV.RR
+  name: Roles, Responsibilities, and Authorities
+- id: GV.PO
+  name: Policy
+- id: GV.OV
+  name: Oversight
+- id: GV.SC
+  name: Cybersecurity Supply Chain Risk Management
+- id: ID.AM
+  name: Asset Management
+- id: ID.RA
+  name: Risk Assessment
+- id: ID.IM
+  name: Improvement
+- id: PR.AA
+  name: Identity Management, Authentication, and Access Control
+- id: PR.AT
+  name: Awareness and Training
+- id: PR.DS
+  name: Data Security
+- id: PR.PS
+  name: Platform Security
+- id: PR.IR
+  name: Technology Infrastructure Resilience
+- id: DE.CM
+  name: Continuous Monitoring
+- id: DE.AE
+  name: Adverse Event Analysis
+- id: RS.MA
+  name: Incident Management
+- id: RS.AN
+  name: Incident Analysis
+- id: RS.CO
+  name: Incident Response Reporting and Communication
+- id: RS.MI
+  name: Incident Mitigation
+- id: RC.RP
+  name: Incident Recovery Plan Execution
+- id: RC.CO
+  name: Incident Recovery Communication
+controls:
+- id: GV.OC-01
+  title: The organizational mission is understood and informs cybersecurity risk management
+  group: GV
+  group_name: GOVERN
+  category: GV.OC
+  category_name: Organizational Context
+- id: GV.OC-02
+  title: Internal and external stakeholders are understood, and their needs and expectations regarding cybersecurity risk management are understood and considered
+  group: GV
+  group_name: GOVERN
+  category: GV.OC
+  category_name: Organizational Context
+- id: GV.OC-03
+  title: Legal, regulatory, and contractual requirements regarding cybersecurity - including privacy and civil liberties obligations - are understood and managed
+  group: GV
+  group_name: GOVERN
+  category: GV.OC
+  category_name: Organizational Context
+- id: GV.OC-04
+  title: Critical objectives, capabilities, and services that stakeholders depend on or expect from the organization are understood and communicated
+  group: GV
+  group_name: GOVERN
+  category: GV.OC
+  category_name: Organizational Context
+- id: GV.OC-05
+  title: Outcomes, capabilities, and services that the organization depends on are understood and communicated
+  group: GV
+  group_name: GOVERN
+  category: GV.OC
+  category_name: Organizational Context
+- id: GV.RM-01
+  title: Risk management objectives are established and agreed to by organizational stakeholders
+  group: GV
+  group_name: GOVERN
+  category: GV.RM
+  category_name: Risk Management Strategy
+- id: GV.RM-02
+  title: Risk appetite and risk tolerance statements are established, communicated, and maintained
+  group: GV
+  group_name: GOVERN
+  category: GV.RM
+  category_name: Risk Management Strategy
+- id: GV.RM-03
+  title: Cybersecurity risk management activities and outcomes are included in enterprise risk management processes
+  group: GV
+  group_name: GOVERN
+  category: GV.RM
+  category_name: Risk Management Strategy
+- id: GV.RM-04
+  title: Strategic direction that describes appropriate risk response options is established and communicated
+  group: GV
+  group_name: GOVERN
+  category: GV.RM
+  category_name: Risk Management Strategy
+- id: GV.RM-05
+  title: Lines of communication across the organization are established for cybersecurity risks, including risks from suppliers and other third parties
+  group: GV
+  group_name: GOVERN
+  category: GV.RM
+  category_name: Risk Management Strategy
+- id: GV.RM-06
+  title: A standardized method for calculating, documenting, categorizing, and prioritizing cybersecurity risks is established and communicated
+  group: GV
+  group_name: GOVERN
+  category: GV.RM
+  category_name: Risk Management Strategy
+- id: GV.RM-07
+  title: Strategic opportunities (i.e., positive risks) are characterized and are included in organizational cybersecurity risk discussions
+  group: GV
+  group_name: GOVERN
+  category: GV.RM
+  category_name: Risk Management Strategy
+- id: GV.RR-01
+  title: Organizational leadership is responsible and accountable for cybersecurity risk and fosters a culture that is risk-aware, ethical, and continually improving
+  group: GV
+  group_name: GOVERN
+  category: GV.RR
+  category_name: Roles, Responsibilities, and Authorities
+- id: GV.RR-02
+  title: Roles, responsibilities, and authorities related to cybersecurity risk management are established, communicated, understood, and enforced
+  group: GV
+  group_name: GOVERN
+  category: GV.RR
+  category_name: Roles, Responsibilities, and Authorities
+- id: GV.RR-03
+  title: Adequate resources are allocated commensurate with the cybersecurity risk strategy, roles, responsibilities, and policies
+  group: GV
+  group_name: GOVERN
+  category: GV.RR
+  category_name: Roles, Responsibilities, and Authorities
+- id: GV.RR-04
+  title: Cybersecurity is included in human resources practices
+  group: GV
+  group_name: GOVERN
+  category: GV.RR
+  category_name: Roles, Responsibilities, and Authorities
+- id: GV.PO-01
+  title: Policy for managing cybersecurity risks is established based on organizational context, cybersecurity strategy, and priorities and is communicated and enforced
+  group: GV
+  group_name: GOVERN
+  category: GV.PO
+  category_name: Policy
+- id: GV.PO-02
+  title: Policy for managing cybersecurity risks is reviewed, updated, communicated, and enforced to reflect changes in requirements, threats, technology, and organizational mission
+  group: GV
+  group_name: GOVERN
+  category: GV.PO
+  category_name: Policy
+- id: GV.OV-01
+  title: Cybersecurity risk management strategy outcomes are reviewed to inform and adjust strategy and direction
+  group: GV
+  group_name: GOVERN
+  category: GV.OV
+  category_name: Oversight
+- id: GV.OV-02
+  title: The cybersecurity risk management strategy is reviewed and adjusted to ensure coverage of organizational requirements and risks
+  group: GV
+  group_name: GOVERN
+  category: GV.OV
+  category_name: Oversight
+- id: GV.OV-03
+  title: Organizational cybersecurity risk management performance is evaluated and reviewed for adjustments needed
+  group: GV
+  group_name: GOVERN
+  category: GV.OV
+  category_name: Oversight
+- id: GV.SC-01
+  title: A cybersecurity supply chain risk management program, strategy, objectives, policies, and processes are established and agreed to by organizational stakeholders
+  group: GV
+  group_name: GOVERN
+  category: GV.SC
+  category_name: Cybersecurity Supply Chain Risk Management
+- id: GV.SC-02
+  title: Cybersecurity roles and responsibilities for suppliers, customers, and partners are established, communicated, and coordinated internally and externally
+  group: GV
+  group_name: GOVERN
+  category: GV.SC
+  category_name: Cybersecurity Supply Chain Risk Management
+- id: GV.SC-03
+  title: Cybersecurity supply chain risk management is integrated into cybersecurity and enterprise risk management, risk assessment, and improvement processes
+  group: GV
+  group_name: GOVERN
+  category: GV.SC
+  category_name: Cybersecurity Supply Chain Risk Management
+- id: GV.SC-04
+  title: Suppliers are known and prioritized by criticality
+  group: GV
+  group_name: GOVERN
+  category: GV.SC
+  category_name: Cybersecurity Supply Chain Risk Management
+- id: GV.SC-05
+  title: Requirements to address cybersecurity risks in supply chains are established, prioritized, and integrated into contracts and other types of agreements with suppliers and other relevant third parties
+  group: GV
+  group_name: GOVERN
+  category: GV.SC
+  category_name: Cybersecurity Supply Chain Risk Management
+- id: GV.SC-06
+  title: Planning and due diligence are performed to reduce risks before entering into formal supplier or other third-party relationships
+  group: GV
+  group_name: GOVERN
+  category: GV.SC
+  category_name: Cybersecurity Supply Chain Risk Management
+- id: GV.SC-07
+  title: The risks posed by a supplier, their products and services, and other third parties are understood, recorded, prioritized, assessed, responded to, and monitored over the course of the relationship
+  group: GV
+  group_name: GOVERN
+  category: GV.SC
+  category_name: Cybersecurity Supply Chain Risk Management
+- id: GV.SC-08
+  title: Relevant suppliers and other third parties are included in incident planning, response, and recovery activities
+  group: GV
+  group_name: GOVERN
+  category: GV.SC
+  category_name: Cybersecurity Supply Chain Risk Management
+- id: GV.SC-09
+  title: Supply chain security practices are integrated into cybersecurity and enterprise risk management programs, and their performance is monitored throughout the technology product and service life
+    cycle
+  group: GV
+  group_name: GOVERN
+  category: GV.SC
+  category_name: Cybersecurity Supply Chain Risk Management
+- id: GV.SC-10
+  title: Cybersecurity supply chain risk management plans include provisions for activities that occur after the conclusion of a partnership or service agreement
+  group: GV
+  group_name: GOVERN
+  category: GV.SC
+  category_name: Cybersecurity Supply Chain Risk Management
+- id: ID.AM-01
+  title: Inventories of hardware managed by the organization are maintained
+  group: ID
+  group_name: IDENTIFY
+  category: ID.AM
+  category_name: Asset Management
+- id: ID.AM-02
+  title: Inventories of software, services, and systems managed by the organization are maintained
+  group: ID
+  group_name: IDENTIFY
+  category: ID.AM
+  category_name: Asset Management
+- id: ID.AM-03
+  title: Representations of the organization's authorized network communication and internal and external network data flows are maintained
+  group: ID
+  group_name: IDENTIFY
+  category: ID.AM
+  category_name: Asset Management
+- id: ID.AM-04
+  title: Inventories of services provided by suppliers are maintained
+  group: ID
+  group_name: IDENTIFY
+  category: ID.AM
+  category_name: Asset Management
+- id: ID.AM-05
+  title: Assets are prioritized based on classification, criticality, resources, and impact on the mission
+  group: ID
+  group_name: IDENTIFY
+  category: ID.AM
+  category_name: Asset Management
+- id: ID.AM-07
+  title: Inventories of data and corresponding metadata for designated data types are maintained
+  group: ID
+  group_name: IDENTIFY
+  category: ID.AM
+  category_name: Asset Management
+- id: ID.AM-08
+  title: Systems, hardware, software, services, and data are managed throughout their life cycles
+  group: ID
+  group_name: IDENTIFY
+  category: ID.AM
+  category_name: Asset Management
+- id: ID.RA-01
+  title: Vulnerabilities in assets are identified, validated, and recorded
+  group: ID
+  group_name: IDENTIFY
+  category: ID.RA
+  category_name: Risk Assessment
+- id: ID.RA-02
+  title: Cyber threat intelligence is received from information sharing forums and sources
+  group: ID
+  group_name: IDENTIFY
+  category: ID.RA
+  category_name: Risk Assessment
+- id: ID.RA-03
+  title: Internal and external threats to the organization are identified and recorded
+  group: ID
+  group_name: IDENTIFY
+  category: ID.RA
+  category_name: Risk Assessment
+- id: ID.RA-04
+  title: Potential impacts and likelihoods of threats exploiting vulnerabilities are identified and recorded
+  group: ID
+  group_name: IDENTIFY
+  category: ID.RA
+  category_name: Risk Assessment
+- id: ID.RA-05
+  title: Threats, vulnerabilities, likelihoods, and impacts are used to understand inherent risk and inform risk response prioritization
+  group: ID
+  group_name: IDENTIFY
+  category: ID.RA
+  category_name: Risk Assessment
+- id: ID.RA-06
+  title: Risk responses are chosen, prioritized, planned, tracked, and communicated
+  group: ID
+  group_name: IDENTIFY
+  category: ID.RA
+  category_name: Risk Assessment
+- id: ID.RA-07
+  title: Changes and exceptions are managed, assessed for risk impact, recorded, and tracked
+  group: ID
+  group_name: IDENTIFY
+  category: ID.RA
+  category_name: Risk Assessment
+- id: ID.RA-08
+  title: Processes for receiving, analyzing, and responding to vulnerability disclosures are established
+  group: ID
+  group_name: IDENTIFY
+  category: ID.RA
+  category_name: Risk Assessment
+- id: ID.RA-09
+  title: The authenticity and integrity of hardware and software are assessed prior to acquisition and use
+  group: ID
+  group_name: IDENTIFY
+  category: ID.RA
+  category_name: Risk Assessment
+- id: ID.RA-10
+  title: Critical suppliers are assessed prior to acquisition
+  group: ID
+  group_name: IDENTIFY
+  category: ID.RA
+  category_name: Risk Assessment
+- id: ID.IM-01
+  title: Improvements are identified from evaluations
+  group: ID
+  group_name: IDENTIFY
+  category: ID.IM
+  category_name: Improvement
+- id: ID.IM-02
+  title: Improvements are identified from security tests and exercises, including those done in coordination with suppliers and relevant third parties
+  group: ID
+  group_name: IDENTIFY
+  category: ID.IM
+  category_name: Improvement
+- id: ID.IM-03
+  title: Improvements are identified from execution of operational processes, procedures, and activities
+  group: ID
+  group_name: IDENTIFY
+  category: ID.IM
+  category_name: Improvement
+- id: ID.IM-04
+  title: Incident response plans and other cybersecurity plans that affect operations are established, communicated, maintained, and improved
+  group: ID
+  group_name: IDENTIFY
+  category: ID.IM
+  category_name: Improvement
+- id: PR.AA-01
+  title: Identities and credentials for authorized users, services, and hardware are managed by the organization
+  group: PR
+  group_name: PROTECT
+  category: PR.AA
+  category_name: Identity Management, Authentication, and Access Control
+- id: PR.AA-02
+  title: Identities are proofed and bound to credentials based on the context of interactions
+  group: PR
+  group_name: PROTECT
+  category: PR.AA
+  category_name: Identity Management, Authentication, and Access Control
+- id: PR.AA-03
+  title: Users, services, and hardware are authenticated
+  group: PR
+  group_name: PROTECT
+  category: PR.AA
+  category_name: Identity Management, Authentication, and Access Control
+- id: PR.AA-04
+  title: Identity assertions are protected, conveyed, and verified
+  group: PR
+  group_name: PROTECT
+  category: PR.AA
+  category_name: Identity Management, Authentication, and Access Control
+- id: PR.AA-05
+  title: Access permissions, entitlements, and authorizations are defined in a policy, managed, enforced, and reviewed, and incorporate the principles of least privilege and separation of duties
+  group: PR
+  group_name: PROTECT
+  category: PR.AA
+  category_name: Identity Management, Authentication, and Access Control
+- id: PR.AA-06
+  title: Physical access to assets is managed, monitored, and enforced commensurate with risk
+  group: PR
+  group_name: PROTECT
+  category: PR.AA
+  category_name: Identity Management, Authentication, and Access Control
+- id: PR.AT-01
+  title: Personnel are provided with awareness and training so that they possess the knowledge and skills to perform general tasks with cybersecurity risks in mind
+  group: PR
+  group_name: PROTECT
+  category: PR.AT
+  category_name: Awareness and Training
+- id: PR.AT-02
+  title: Individuals in specialized roles are provided with awareness and training so that they possess the knowledge and skills to perform relevant tasks with cybersecurity risks in mind
+  group: PR
+  group_name: PROTECT
+  category: PR.AT
+  category_name: Awareness and Training
+- id: PR.DS-01
+  title: The confidentiality, integrity, and availability of data-at-rest are protected
+  group: PR
+  group_name: PROTECT
+  category: PR.DS
+  category_name: Data Security
+- id: PR.DS-02
+  title: The confidentiality, integrity, and availability of data-in-transit are protected
+  group: PR
+  group_name: PROTECT
+  category: PR.DS
+  category_name: Data Security
+- id: PR.DS-10
+  title: The confidentiality, integrity, and availability of data-in-use are protected
+  group: PR
+  group_name: PROTECT
+  category: PR.DS
+  category_name: Data Security
+- id: PR.DS-11
+  title: Backups of data are created, protected, maintained, and tested
+  group: PR
+  group_name: PROTECT
+  category: PR.DS
+  category_name: Data Security
+- id: PR.PS-01
+  title: Configuration management practices are established and applied
+  group: PR
+  group_name: PROTECT
+  category: PR.PS
+  category_name: Platform Security
+- id: PR.PS-02
+  title: Software is maintained, replaced, and removed commensurate with risk
+  group: PR
+  group_name: PROTECT
+  category: PR.PS
+  category_name: Platform Security
+- id: PR.PS-03
+  title: Hardware is maintained, replaced, and removed commensurate with risk
+  group: PR
+  group_name: PROTECT
+  category: PR.PS
+  category_name: Platform Security
+- id: PR.PS-04
+  title: Log records are generated and made available for continuous monitoring
+  group: PR
+  group_name: PROTECT
+  category: PR.PS
+  category_name: Platform Security
+- id: PR.PS-05
+  title: Installation and execution of unauthorized software are prevented
+  group: PR
+  group_name: PROTECT
+  category: PR.PS
+  category_name: Platform Security
+- id: PR.PS-06
+  title: Secure software development practices are integrated, and their performance is monitored throughout the software development life cycle
+  group: PR
+  group_name: PROTECT
+  category: PR.PS
+  category_name: Platform Security
+- id: PR.IR-01
+  title: Networks and environments are protected from unauthorized logical access and usage
+  group: PR
+  group_name: PROTECT
+  category: PR.IR
+  category_name: Technology Infrastructure Resilience
+- id: PR.IR-02
+  title: The organization's technology assets are protected from environmental threats
+  group: PR
+  group_name: PROTECT
+  category: PR.IR
+  category_name: Technology Infrastructure Resilience
+- id: PR.IR-03
+  title: Mechanisms are implemented to achieve resilience requirements in normal and adverse situations
+  group: PR
+  group_name: PROTECT
+  category: PR.IR
+  category_name: Technology Infrastructure Resilience
+- id: PR.IR-04
+  title: Adequate resource capacity to ensure availability is maintained
+  group: PR
+  group_name: PROTECT
+  category: PR.IR
+  category_name: Technology Infrastructure Resilience
+- id: DE.CM-01
+  title: Networks and network services are monitored to find potentially adverse events
+  group: DE
+  group_name: DETECT
+  category: DE.CM
+  category_name: Continuous Monitoring
+- id: DE.CM-02
+  title: The physical environment is monitored to find potentially adverse events
+  group: DE
+  group_name: DETECT
+  category: DE.CM
+  category_name: Continuous Monitoring
+- id: DE.CM-03
+  title: Personnel activity and technology usage are monitored to find potentially adverse events
+  group: DE
+  group_name: DETECT
+  category: DE.CM
+  category_name: Continuous Monitoring
+- id: DE.CM-06
+  title: External service provider activities and services are monitored to find potentially adverse events
+  group: DE
+  group_name: DETECT
+  category: DE.CM
+  category_name: Continuous Monitoring
+- id: DE.CM-09
+  title: Computing hardware and software, runtime environments, and their data are monitored to find potentially adverse events
+  group: DE
+  group_name: DETECT
+  category: DE.CM
+  category_name: Continuous Monitoring
+- id: DE.AE-02
+  title: Potentially adverse events are analyzed to better understand associated activities
+  group: DE
+  group_name: DETECT
+  category: DE.AE
+  category_name: Adverse Event Analysis
+- id: DE.AE-03
+  title: Information is correlated from multiple sources
+  group: DE
+  group_name: DETECT
+  category: DE.AE
+  category_name: Adverse Event Analysis
+- id: DE.AE-04
+  title: The estimated impact and scope of adverse events are understood
+  group: DE
+  group_name: DETECT
+  category: DE.AE
+  category_name: Adverse Event Analysis
+- id: DE.AE-06
+  title: Information on adverse events is provided to authorized staff and tools
+  group: DE
+  group_name: DETECT
+  category: DE.AE
+  category_name: Adverse Event Analysis
+- id: DE.AE-07
+  title: Cyber threat intelligence and other contextual information are integrated into the analysis
+  group: DE
+  group_name: DETECT
+  category: DE.AE
+  category_name: Adverse Event Analysis
+- id: DE.AE-08
+  title: Incidents are declared when adverse events meet the defined incident criteria
+  group: DE
+  group_name: DETECT
+  category: DE.AE
+  category_name: Adverse Event Analysis
+- id: RS.MA-01
+  title: The incident response plan is executed in coordination with relevant third parties once an incident is declared
+  group: RS
+  group_name: RESPOND
+  category: RS.MA
+  category_name: Incident Management
+- id: RS.MA-02
+  title: Incident reports are triaged and validated
+  group: RS
+  group_name: RESPOND
+  category: RS.MA
+  category_name: Incident Management
+- id: RS.MA-03
+  title: Incidents are categorized and prioritized
+  group: RS
+  group_name: RESPOND
+  category: RS.MA
+  category_name: Incident Management
+- id: RS.MA-04
+  title: Incidents are escalated or elevated as needed
+  group: RS
+  group_name: RESPOND
+  category: RS.MA
+  category_name: Incident Management
+- id: RS.MA-05
+  title: The criteria for initiating incident recovery are applied
+  group: RS
+  group_name: RESPOND
+  category: RS.MA
+  category_name: Incident Management
+- id: RS.AN-03
+  title: Analysis is performed to establish what has taken place during an incident and the root cause of the incident
+  group: RS
+  group_name: RESPOND
+  category: RS.AN
+  category_name: Incident Analysis
+- id: RS.AN-06
+  title: Actions performed during an investigation are recorded, and the records' integrity and provenance are preserved
+  group: RS
+  group_name: RESPOND
+  category: RS.AN
+  category_name: Incident Analysis
+- id: RS.AN-07
+  title: Incident data and metadata are collected, and their integrity and provenance are preserved
+  group: RS
+  group_name: RESPOND
+  category: RS.AN
+  category_name: Incident Analysis
+- id: RS.AN-08
+  title: An incident's magnitude is estimated and validated
+  group: RS
+  group_name: RESPOND
+  category: RS.AN
+  category_name: Incident Analysis
+- id: RS.CO-02
+  title: Internal and external stakeholders are notified of incidents
+  group: RS
+  group_name: RESPOND
+  category: RS.CO
+  category_name: Incident Response Reporting and Communication
+- id: RS.CO-03
+  title: Information is shared with designated internal and external stakeholders
+  group: RS
+  group_name: RESPOND
+  category: RS.CO
+  category_name: Incident Response Reporting and Communication
+- id: RS.MI-01
+  title: Incidents are contained
+  group: RS
+  group_name: RESPOND
+  category: RS.MI
+  category_name: Incident Mitigation
+- id: RS.MI-02
+  title: Incidents are eradicated
+  group: RS
+  group_name: RESPOND
+  category: RS.MI
+  category_name: Incident Mitigation
+- id: RC.RP-01
+  title: The recovery portion of the incident response plan is executed once initiated from the incident response process
+  group: RC
+  group_name: RECOVER
+  category: RC.RP
+  category_name: Incident Recovery Plan Execution
+- id: RC.RP-02
+  title: Recovery actions are selected, scoped, prioritized, and performed
+  group: RC
+  group_name: RECOVER
+  category: RC.RP
+  category_name: Incident Recovery Plan Execution
+- id: RC.RP-03
+  title: The integrity of backups and other restoration assets is verified before using them for restoration
+  group: RC
+  group_name: RECOVER
+  category: RC.RP
+  category_name: Incident Recovery Plan Execution
+- id: RC.RP-04
+  title: Critical mission functions and cybersecurity risk management are considered to establish post-incident operational norms
+  group: RC
+  group_name: RECOVER
+  category: RC.RP
+  category_name: Incident Recovery Plan Execution
+- id: RC.RP-05
+  title: The integrity of restored assets is verified, systems and services are restored, and normal operating status is confirmed
+  group: RC
+  group_name: RECOVER
+  category: RC.RP
+  category_name: Incident Recovery Plan Execution
+- id: RC.RP-06
+  title: The end of incident recovery is declared based on criteria, and incident-related documentation is completed
+  group: RC
+  group_name: RECOVER
+  category: RC.RP
+  category_name: Incident Recovery Plan Execution
+- id: RC.CO-03
+  title: Recovery activities and progress in restoring operational capabilities are communicated to designated internal and external stakeholders
+  group: RC
+  group_name: RECOVER
+  category: RC.CO
+  category_name: Incident Recovery Communication
+- id: RC.CO-04
+  title: Public updates on incident recovery are shared using approved methods and messaging
+  group: RC
+  group_name: RECOVER
+  category: RC.CO
+  category_name: Incident Recovery Communication

@@ -1,0 +1,6496 @@
+{
+  "generated_at": "2026-11-29T23:28:51+00:00",
+  "tool_version": "1.0.0",
+  "organization": "Acme Analytics (fictional demo organization)",
+  "synthetic": true,
+  "subject": {
+    "github_repo": "acme-analytics/platform (fictional)",
+    "aws_account": "000000000000 (fictional)"
+  },
+  "as_of": "2026-11-29",
+  "snapshots": 12,
+  "collection_errors": {},
+  "checks": [
+    {
+      "check_id": "GH-01",
+      "title": "Default branch is protected",
+      "source": "github",
+      "status": "pass",
+      "observed": true,
+      "expected": null,
+      "reason": ""
+    },
+    {
+      "check_id": "GH-02",
+      "title": "Pull request approval required before merge",
+      "source": "github",
+      "status": "pass",
+      "observed": 1,
+      "expected": 1,
+      "reason": ""
+    },
+    {
+      "check_id": "GH-03",
+      "title": "Force pushes to the default branch are blocked",
+      "source": "github",
+      "status": "pass",
+      "observed": true,
+      "expected": null,
+      "reason": ""
+    },
+    {
+      "check_id": "GH-04",
+      "title": "Required status checks gate merges",
+      "source": "github",
+      "status": "pass",
+      "observed": true,
+      "expected": null,
+      "reason": ""
+    },
+    {
+      "check_id": "GH-05",
+      "title": "Vulnerability disclosure policy (SECURITY.md) published",
+      "source": "github",
+      "status": "pass",
+      "observed": true,
+      "expected": null,
+      "reason": ""
+    },
+    {
+      "check_id": "GH-06",
+      "title": "Code ownership (CODEOWNERS) defined",
+      "source": "github",
+      "status": "pass",
+      "observed": true,
+      "expected": null,
+      "reason": ""
+    },
+    {
+      "check_id": "GH-07",
+      "title": "Automated dependency updates configured",
+      "source": "github",
+      "status": "pass",
+      "observed": true,
+      "expected": null,
+      "reason": ""
+    },
+    {
+      "check_id": "GH-08",
+      "title": "No open critical or high severity Dependabot alerts",
+      "source": "github",
+      "status": "fail",
+      "observed": 3,
+      "expected": 0,
+      "reason": ""
+    },
+    {
+      "check_id": "GH-09",
+      "title": "Static code analysis (code scanning) enabled",
+      "source": "github",
+      "status": "pass",
+      "observed": true,
+      "expected": null,
+      "reason": ""
+    },
+    {
+      "check_id": "GH-10",
+      "title": "No open critical or high severity code scanning alerts",
+      "source": "github",
+      "status": "fail",
+      "observed": 2,
+      "expected": 0,
+      "reason": ""
+    },
+    {
+      "check_id": "GH-11",
+      "title": "Secret scanning enabled",
+      "source": "github",
+      "status": "pass",
+      "observed": true,
+      "expected": null,
+      "reason": ""
+    },
+    {
+      "check_id": "GH-12",
+      "title": "Workflows declare least privilege token permissions",
+      "source": "github",
+      "status": "fail",
+      "observed": 4,
+      "expected": 0,
+      "reason": ""
+    },
+    {
+      "check_id": "GH-13",
+      "title": "Third party Actions pinned to a full commit SHA",
+      "source": "github",
+      "status": "fail",
+      "observed": 9,
+      "expected": 0,
+      "reason": ""
+    },
+    {
+      "check_id": "GH-14",
+      "title": "Recent commits are cryptographically signed (80% or more)",
+      "source": "github",
+      "status": "fail",
+      "observed": 0.34,
+      "expected": 0.8,
+      "reason": ""
+    },
+    {
+      "check_id": "GH-15",
+      "title": "Software license declared",
+      "source": "github",
+      "status": "pass",
+      "observed": true,
+      "expected": null,
+      "reason": ""
+    },
+    {
+      "check_id": "GH-16",
+      "title": "Organization requires two factor authentication",
+      "source": "github",
+      "status": "pass",
+      "observed": true,
+      "expected": null,
+      "reason": ""
+    },
+    {
+      "check_id": "AWS-01",
+      "title": "Root account has MFA enabled",
+      "source": "aws",
+      "status": "pass",
+      "observed": true,
+      "expected": null,
+      "reason": ""
+    },
+    {
+      "check_id": "AWS-02",
+      "title": "Root account has no access keys",
+      "source": "aws",
+      "status": "pass",
+      "observed": false,
+      "expected": null,
+      "reason": ""
+    },
+    {
+      "check_id": "AWS-03",
+      "title": "All IAM users with console access have MFA",
+      "source": "aws",
+      "status": "fail",
+      "observed": 2,
+      "expected": 0,
+      "reason": ""
+    },
+    {
+      "check_id": "AWS-04",
+      "title": "IAM password policy requires 14 or more characters",
+      "source": "aws",
+      "status": "fail",
+      "observed": 8,
+      "expected": 14,
+      "reason": ""
+    },
+    {
+      "check_id": "AWS-05",
+      "title": "No active access keys older than 90 days",
+      "source": "aws",
+      "status": "fail",
+      "observed": 5,
+      "expected": 0,
+      "reason": ""
+    },
+    {
+      "check_id": "AWS-06",
+      "title": "Multi region CloudTrail trail is logging",
+      "source": "aws",
+      "status": "pass",
+      "observed": true,
+      "expected": null,
+      "reason": ""
+    },
+    {
+      "check_id": "AWS-07",
+      "title": "CloudTrail log file validation enabled",
+      "source": "aws",
+      "status": "fail",
+      "observed": false,
+      "expected": null,
+      "reason": ""
+    },
+    {
+      "check_id": "AWS-08",
+      "title": "GuardDuty threat detection enabled",
+      "source": "aws",
+      "status": "pass",
+      "observed": true,
+      "expected": null,
+      "reason": ""
+    },
+    {
+      "check_id": "AWS-09",
+      "title": "Account level S3 Block Public Access enabled",
+      "source": "aws",
+      "status": "fail",
+      "observed": false,
+      "expected": null,
+      "reason": ""
+    },
+    {
+      "check_id": "AWS-10",
+      "title": "EBS encryption by default enabled",
+      "source": "aws",
+      "status": "pass",
+      "observed": true,
+      "expected": null,
+      "reason": ""
+    },
+    {
+      "check_id": "AWS-11",
+      "title": "AWS Config is recording resource configuration",
+      "source": "aws",
+      "status": "pass",
+      "observed": true,
+      "expected": null,
+      "reason": ""
+    },
+    {
+      "check_id": "AWS-12",
+      "title": "Security Hub enabled",
+      "source": "aws",
+      "status": "pass",
+      "observed": true,
+      "expected": null,
+      "reason": ""
+    },
+    {
+      "check_id": "AWS-13",
+      "title": "At least one AWS Backup plan exists",
+      "source": "aws",
+      "status": "fail",
+      "observed": 0,
+      "expected": 1,
+      "reason": ""
+    },
+    {
+      "check_id": "ATT-01",
+      "title": "Information security policy approved in the last 12 months",
+      "source": "attestation",
+      "status": "pass",
+      "observed": "2026-07-31",
+      "expected": 365,
+      "reason": "121 days old (limit 365)"
+    },
+    {
+      "check_id": "ATT-02",
+      "title": "Security awareness training completed by 95% or more of staff",
+      "source": "attestation",
+      "status": "fail",
+      "observed": 88,
+      "expected": 95,
+      "reason": ""
+    },
+    {
+      "check_id": "ATT-03",
+      "title": "Background screening completed for all new hires",
+      "source": "attestation",
+      "status": "pass",
+      "observed": 100,
+      "expected": 100,
+      "reason": ""
+    },
+    {
+      "check_id": "ATT-04",
+      "title": "Information security risk assessment performed in the last 12 months",
+      "source": "attestation",
+      "status": "pass",
+      "observed": "2026-07-31",
+      "expected": 365,
+      "reason": "121 days old (limit 365)"
+    },
+    {
+      "check_id": "ATT-05",
+      "title": "Incident response plan tested in the last 12 months",
+      "source": "attestation",
+      "status": "pass",
+      "observed": "2026-07-31",
+      "expected": 365,
+      "reason": "121 days old (limit 365)"
+    },
+    {
+      "check_id": "ATT-06",
+      "title": "Business continuity and disaster recovery test in the last 12 months",
+      "source": "attestation",
+      "status": "fail",
+      "observed": "2025-07-02",
+      "expected": 365,
+      "reason": "515 days old (limit 365)"
+    },
+    {
+      "check_id": "ATT-07",
+      "title": "User access review completed in the last 90 days",
+      "source": "attestation",
+      "status": "pass",
+      "observed": "2026-10-30",
+      "expected": 90,
+      "reason": "30 days old (limit 90)"
+    },
+    {
+      "check_id": "ATT-08",
+      "title": "Leaver access revoked within SLA for all terminations",
+      "source": "attestation",
+      "status": "pass",
+      "observed": 100,
+      "expected": 100,
+      "reason": ""
+    },
+    {
+      "check_id": "ATT-09",
+      "title": "All critical vendors reviewed in the last 12 months",
+      "source": "attestation",
+      "status": "fail",
+      "observed": 75,
+      "expected": 100,
+      "reason": ""
+    },
+    {
+      "check_id": "ATT-10",
+      "title": "Asset inventory reviewed in the last 12 months",
+      "source": "attestation",
+      "status": "pass",
+      "observed": "2026-07-31",
+      "expected": 365,
+      "reason": "121 days old (limit 365)"
+    },
+    {
+      "check_id": "ATT-11",
+      "title": "Data classification policy defined",
+      "source": "attestation",
+      "status": "pass",
+      "observed": true,
+      "expected": null,
+      "reason": ""
+    },
+    {
+      "check_id": "ATT-12",
+      "title": "Internal audit or independent review in the last 12 months",
+      "source": "attestation",
+      "status": "fail",
+      "observed": "2025-07-02",
+      "expected": 365,
+      "reason": "515 days old (limit 365)"
+    },
+    {
+      "check_id": "ATT-13",
+      "title": "Management review of the security program in the last 12 months",
+      "source": "attestation",
+      "status": "pass",
+      "observed": "2026-07-31",
+      "expected": 365,
+      "reason": "121 days old (limit 365)"
+    },
+    {
+      "check_id": "ATT-14",
+      "title": "Penetration test performed in the last 12 months",
+      "source": "attestation",
+      "status": "pass",
+      "observed": "2026-07-31",
+      "expected": 365,
+      "reason": "121 days old (limit 365)"
+    },
+    {
+      "check_id": "ATT-15",
+      "title": "Cloud provider assurance reports reviewed (inherited physical controls)",
+      "source": "attestation",
+      "status": "pass",
+      "observed": "2026-07-31",
+      "expected": 365,
+      "reason": "121 days old (limit 365)"
+    },
+    {
+      "check_id": "ATT-16",
+      "title": "Privacy notice published and reviewed in the last 12 months",
+      "source": "attestation",
+      "status": "pass",
+      "observed": "2026-07-31",
+      "expected": 365,
+      "reason": "121 days old (limit 365)"
+    },
+    {
+      "check_id": "ATT-17",
+      "title": "Encryption in transit standard (TLS 1.2 or higher) enforced",
+      "source": "attestation",
+      "status": "pass",
+      "observed": true,
+      "expected": null,
+      "reason": ""
+    },
+    {
+      "check_id": "ATT-18",
+      "title": "Accountable security owner formally designated",
+      "source": "attestation",
+      "status": "pass",
+      "observed": true,
+      "expected": null,
+      "reason": ""
+    },
+    {
+      "check_id": "ATT-19",
+      "title": "Threat intelligence sources monitored",
+      "source": "attestation",
+      "status": "not_collected",
+      "observed": null,
+      "expected": null,
+      "reason": "evidence not collected"
+    },
+    {
+      "check_id": "ATT-20",
+      "title": "Endpoints with disk encryption and EDR (95% or more)",
+      "source": "attestation",
+      "status": "fail",
+      "observed": 91,
+      "expected": 95,
+      "reason": ""
+    },
+    {
+      "check_id": "ATT-21",
+      "title": "Capacity and availability monitoring with alerting in place",
+      "source": "attestation",
+      "status": "not_collected",
+      "observed": null,
+      "expected": null,
+      "reason": "evidence not collected"
+    },
+    {
+      "check_id": "ATT-22",
+      "title": "Security incidents in the period have complete response records",
+      "source": "attestation",
+      "status": "pass",
+      "observed": 100,
+      "expected": 100,
+      "reason": ""
+    }
+  ],
+  "check_meta": {
+    "GH-01": {
+      "rationale": "Unprotected default branches allow unreviewed or destructive changes to production code.",
+      "remediation": "Add a branch ruleset (or classic branch protection) to the default branch.",
+      "operator": "is_true",
+      "evidence": "github.default_branch.protected",
+      "mappings": {
+        "iso27001_2022": [
+          "A.8.32",
+          "A.8.4"
+        ],
+        "nist_csf_2_0": [
+          "PR.PS-01"
+        ],
+        "soc2_tsc_2017": [
+          "CC8.1"
+        ]
+      }
+    },
+    "GH-02": {
+      "rationale": "Peer review is the primary change authorization and segregation of duties control for code.",
+      "remediation": "Require at least one approving review in the default branch ruleset.",
+      "operator": "gte",
+      "evidence": "github.default_branch.required_approvals",
+      "mappings": {
+        "iso27001_2022": [
+          "A.8.32",
+          "A.5.3",
+          "A.8.28"
+        ],
+        "nist_csf_2_0": [
+          "PR.PS-06",
+          "PR.AA-05"
+        ],
+        "soc2_tsc_2017": [
+          "CC8.1",
+          "CC5.2"
+        ]
+      }
+    },
+    "GH-03": {
+      "rationale": "Force pushes can rewrite history and remove the audit trail of changes.",
+      "remediation": "Enable the \"Block force pushes\" rule on the default branch.",
+      "operator": "is_true",
+      "evidence": "github.default_branch.force_push_blocked",
+      "mappings": {
+        "iso27001_2022": [
+          "A.8.32",
+          "A.8.4"
+        ],
+        "nist_csf_2_0": [
+          "PR.PS-01",
+          "PR.DS-01"
+        ],
+        "soc2_tsc_2017": [
+          "CC8.1"
+        ]
+      }
+    },
+    "GH-04": {
+      "rationale": "Automated tests and scans must pass before a change is accepted.",
+      "remediation": "Require CI status checks to pass before merging.",
+      "operator": "is_true",
+      "evidence": "github.default_branch.required_status_checks",
+      "mappings": {
+        "iso27001_2022": [
+          "A.8.29",
+          "A.8.32"
+        ],
+        "nist_csf_2_0": [
+          "PR.PS-06"
+        ],
+        "soc2_tsc_2017": [
+          "CC8.1"
+        ]
+      }
+    },
+    "GH-05": {
+      "rationale": "External researchers need a defined channel to report vulnerabilities.",
+      "remediation": "Add a SECURITY.md describing how to report vulnerabilities and expected response times.",
+      "operator": "is_true",
+      "evidence": "github.files.security_policy",
+      "mappings": {
+        "iso27001_2022": [
+          "A.8.8"
+        ],
+        "nist_csf_2_0": [
+          "ID.RA-08"
+        ],
+        "soc2_tsc_2017": [
+          "CC2.3"
+        ]
+      }
+    },
+    "GH-06": {
+      "rationale": "Clear ownership ensures changes are reviewed by accountable individuals.",
+      "remediation": "Add a CODEOWNERS file and require code owner review.",
+      "operator": "is_true",
+      "evidence": "github.files.codeowners",
+      "mappings": {
+        "iso27001_2022": [
+          "A.5.2",
+          "A.8.4"
+        ],
+        "nist_csf_2_0": [
+          "GV.RR-02"
+        ],
+        "soc2_tsc_2017": [
+          "CC1.3"
+        ]
+      }
+    },
+    "GH-07": {
+      "rationale": "Outdated dependencies are a leading source of exploitable vulnerabilities.",
+      "remediation": "Add .github/dependabot.yml (or Renovate) covering every package ecosystem in use.",
+      "operator": "is_true",
+      "evidence": "github.files.dependabot_config",
+      "mappings": {
+        "iso27001_2022": [
+          "A.8.8"
+        ],
+        "nist_csf_2_0": [
+          "ID.RA-01",
+          "PR.PS-02"
+        ],
+        "soc2_tsc_2017": [
+          "CC7.1"
+        ]
+      }
+    },
+    "GH-08": {
+      "rationale": "Known vulnerable dependencies with public exploits are actively targeted.",
+      "remediation": "Upgrade or patch the affected packages; document risk acceptance for any exception.",
+      "operator": "lte",
+      "evidence": "github.dependabot.open_critical_high",
+      "mappings": {
+        "iso27001_2022": [
+          "A.8.8"
+        ],
+        "nist_csf_2_0": [
+          "ID.RA-01",
+          "PR.PS-02"
+        ],
+        "soc2_tsc_2017": [
+          "CC7.1"
+        ]
+      }
+    },
+    "GH-09": {
+      "rationale": "SAST catches common coding flaws before release.",
+      "remediation": "Enable CodeQL default setup or another SAST tool that uploads SARIF results.",
+      "operator": "is_true",
+      "evidence": "github.code_scanning.enabled",
+      "mappings": {
+        "iso27001_2022": [
+          "A.8.25",
+          "A.8.28",
+          "A.8.29"
+        ],
+        "nist_csf_2_0": [
+          "PR.PS-06",
+          "ID.RA-01"
+        ],
+        "soc2_tsc_2017": [
+          "CC8.1",
+          "CC7.1"
+        ]
+      }
+    },
+    "GH-10": {
+      "rationale": "Unresolved high severity code findings indicate exploitable weaknesses.",
+      "remediation": "Fix or formally dismiss (with justification) each open high or critical alert.",
+      "operator": "lte",
+      "evidence": "github.code_scanning.open_critical_high",
+      "mappings": {
+        "iso27001_2022": [
+          "A.8.28",
+          "A.8.8"
+        ],
+        "nist_csf_2_0": [
+          "ID.RA-01",
+          "PR.PS-06"
+        ],
+        "soc2_tsc_2017": [
+          "CC7.1"
+        ]
+      }
+    },
+    "GH-11": {
+      "rationale": "Leaked credentials in source code are a common initial access vector.",
+      "remediation": "Enable secret scanning and push protection for the repository or organization.",
+      "operator": "is_true",
+      "evidence": "github.secret_scanning.enabled",
+      "mappings": {
+        "iso27001_2022": [
+          "A.5.17",
+          "A.8.12"
+        ],
+        "nist_csf_2_0": [
+          "PR.AA-01",
+          "DE.CM-09"
+        ],
+        "soc2_tsc_2017": [
+          "CC6.1"
+        ]
+      }
+    },
+    "GH-12": {
+      "rationale": "Workflows without an explicit permissions block inherit the default token scope, which may be write-all.",
+      "remediation": "Add a top level \"permissions:\" block (for example \"contents: read\") to every workflow.",
+      "operator": "lte",
+      "evidence": "github.workflows.missing_permissions",
+      "mappings": {
+        "iso27001_2022": [
+          "A.8.2",
+          "A.5.15"
+        ],
+        "nist_csf_2_0": [
+          "PR.AA-05"
+        ],
+        "soc2_tsc_2017": [
+          "CC6.3"
+        ]
+      }
+    },
+    "GH-13": {
+      "rationale": "Mutable tags let a compromised upstream Action run arbitrary code in your pipeline.",
+      "remediation": "Pin every third party \"uses:\" reference to a 40 character commit SHA and let Dependabot update it.",
+      "operator": "lte",
+      "evidence": "github.workflows.unpinned_actions",
+      "mappings": {
+        "iso27001_2022": [
+          "A.5.21"
+        ],
+        "nist_csf_2_0": [
+          "ID.RA-09",
+          "GV.SC-07"
+        ],
+        "soc2_tsc_2017": [
+          "CC9.2",
+          "CC8.1"
+        ]
+      }
+    },
+    "GH-14": {
+      "rationale": "Signed commits provide integrity and attribution for source changes.",
+      "remediation": "Require signed commits in the branch ruleset and enable vigilant mode for contributors.",
+      "operator": "gte",
+      "evidence": "github.commits.signed_ratio",
+      "mappings": {
+        "iso27001_2022": [
+          "A.8.4",
+          "A.8.24"
+        ],
+        "nist_csf_2_0": [
+          "ID.RA-09"
+        ],
+        "soc2_tsc_2017": [
+          "CC8.1"
+        ]
+      }
+    },
+    "GH-15": {
+      "rationale": "A declared license clarifies intellectual property terms for users and contributors.",
+      "remediation": "Add a LICENSE file.",
+      "operator": "is_true",
+      "evidence": "github.files.license",
+      "mappings": {
+        "iso27001_2022": [
+          "A.5.32"
+        ],
+        "nist_csf_2_0": [
+          "GV.OC-03"
+        ],
+        "soc2_tsc_2017": []
+      }
+    },
+    "GH-16": {
+      "rationale": "Accounts without MFA are vulnerable to credential stuffing and phishing.",
+      "remediation": "Enable \"Require two factor authentication\" in the organization security settings.",
+      "operator": "is_true",
+      "evidence": "github.org.two_factor_required",
+      "mappings": {
+        "iso27001_2022": [
+          "A.8.5",
+          "A.5.17"
+        ],
+        "nist_csf_2_0": [
+          "PR.AA-03"
+        ],
+        "soc2_tsc_2017": [
+          "CC6.1"
+        ]
+      }
+    },
+    "AWS-01": {
+      "rationale": "The root user has unrestricted access to every resource in the account.",
+      "remediation": "Enable a hardware or virtual MFA device for the root user.",
+      "operator": "is_true",
+      "evidence": "aws.iam.root_mfa_enabled",
+      "mappings": {
+        "iso27001_2022": [
+          "A.8.5",
+          "A.8.2"
+        ],
+        "nist_csf_2_0": [
+          "PR.AA-03"
+        ],
+        "soc2_tsc_2017": [
+          "CC6.1"
+        ]
+      }
+    },
+    "AWS-02": {
+      "rationale": "Long lived root access keys cannot be scoped and are high value targets.",
+      "remediation": "Delete all root user access keys and use IAM roles instead.",
+      "operator": "is_false",
+      "evidence": "aws.iam.root_access_keys_present",
+      "mappings": {
+        "iso27001_2022": [
+          "A.8.2",
+          "A.5.17"
+        ],
+        "nist_csf_2_0": [
+          "PR.AA-01",
+          "PR.AA-05"
+        ],
+        "soc2_tsc_2017": [
+          "CC6.1",
+          "CC6.3"
+        ]
+      }
+    },
+    "AWS-03": {
+      "rationale": "Password only console access is vulnerable to phishing and credential reuse.",
+      "remediation": "Enforce MFA for every console user, or move users to IAM Identity Center with MFA.",
+      "operator": "lte",
+      "evidence": "aws.iam.console_users_without_mfa",
+      "mappings": {
+        "iso27001_2022": [
+          "A.8.5"
+        ],
+        "nist_csf_2_0": [
+          "PR.AA-03"
+        ],
+        "soc2_tsc_2017": [
+          "CC6.1"
+        ]
+      }
+    },
+    "AWS-04": {
+      "rationale": "Length is the strongest predictor of password resistance to guessing.",
+      "remediation": "Set the account password policy minimum length to at least 14 (CIS AWS Foundations recommendation).",
+      "operator": "gte",
+      "evidence": "aws.iam.password_min_length",
+      "mappings": {
+        "iso27001_2022": [
+          "A.5.17"
+        ],
+        "nist_csf_2_0": [
+          "PR.AA-01"
+        ],
+        "soc2_tsc_2017": [
+          "CC6.1"
+        ]
+      }
+    },
+    "AWS-05": {
+      "rationale": "Long lived keys increase the window of exposure if leaked.",
+      "remediation": "Rotate or delete access keys older than 90 days; prefer short lived role credentials.",
+      "operator": "lte",
+      "evidence": "aws.iam.stale_access_keys",
+      "mappings": {
+        "iso27001_2022": [
+          "A.5.17",
+          "A.5.18"
+        ],
+        "nist_csf_2_0": [
+          "PR.AA-01"
+        ],
+        "soc2_tsc_2017": [
+          "CC6.1",
+          "CC6.2"
+        ]
+      }
+    },
+    "AWS-06": {
+      "rationale": "Without API audit logs, incidents cannot be detected or investigated.",
+      "remediation": "Create a multi region (ideally organization) trail with logging enabled.",
+      "operator": "is_true",
+      "evidence": "aws.cloudtrail.multi_region_logging",
+      "mappings": {
+        "iso27001_2022": [
+          "A.8.15"
+        ],
+        "nist_csf_2_0": [
+          "PR.PS-04"
+        ],
+        "soc2_tsc_2017": [
+          "CC7.2"
+        ]
+      }
+    },
+    "AWS-07": {
+      "rationale": "Log integrity validation detects tampering with audit records.",
+      "remediation": "Enable log file validation on every trail.",
+      "operator": "is_true",
+      "evidence": "aws.cloudtrail.log_file_validation",
+      "mappings": {
+        "iso27001_2022": [
+          "A.8.15"
+        ],
+        "nist_csf_2_0": [
+          "PR.PS-04",
+          "PR.DS-01"
+        ],
+        "soc2_tsc_2017": [
+          "CC7.2"
+        ]
+      }
+    },
+    "AWS-08": {
+      "rationale": "Managed threat detection surfaces compromised credentials and malicious activity.",
+      "remediation": "Enable GuardDuty in every region in use, ideally through a delegated administrator.",
+      "operator": "is_true",
+      "evidence": "aws.guardduty.enabled",
+      "mappings": {
+        "iso27001_2022": [
+          "A.8.16",
+          "A.8.7"
+        ],
+        "nist_csf_2_0": [
+          "DE.CM-01",
+          "DE.CM-09",
+          "DE.AE-02"
+        ],
+        "soc2_tsc_2017": [
+          "CC7.2"
+        ]
+      }
+    },
+    "AWS-09": {
+      "rationale": "Publicly exposed buckets are a frequent cause of large data breaches.",
+      "remediation": "Turn on all four account level S3 Block Public Access settings.",
+      "operator": "is_true",
+      "evidence": "aws.s3.account_public_access_block",
+      "mappings": {
+        "iso27001_2022": [
+          "A.8.3",
+          "A.8.12"
+        ],
+        "nist_csf_2_0": [
+          "PR.DS-01",
+          "PR.AA-05"
+        ],
+        "soc2_tsc_2017": [
+          "CC6.1",
+          "CC6.6",
+          "C1.1"
+        ]
+      }
+    },
+    "AWS-10": {
+      "rationale": "Default encryption protects data at rest on new volumes and snapshots.",
+      "remediation": "Enable EBS encryption by default in every region in use.",
+      "operator": "is_true",
+      "evidence": "aws.ec2.ebs_encryption_default",
+      "mappings": {
+        "iso27001_2022": [
+          "A.8.24"
+        ],
+        "nist_csf_2_0": [
+          "PR.DS-01"
+        ],
+        "soc2_tsc_2017": [
+          "CC6.1",
+          "C1.1"
+        ]
+      }
+    },
+    "AWS-11": {
+      "rationale": "Configuration history provides an asset inventory and change record.",
+      "remediation": "Enable an AWS Config recorder for all supported resource types.",
+      "operator": "is_true",
+      "evidence": "aws.config.recording",
+      "mappings": {
+        "iso27001_2022": [
+          "A.8.9",
+          "A.5.9"
+        ],
+        "nist_csf_2_0": [
+          "ID.AM-02",
+          "PR.PS-01"
+        ],
+        "soc2_tsc_2017": [
+          "CC7.1"
+        ]
+      }
+    },
+    "AWS-12": {
+      "rationale": "Centralized posture findings support continuous control monitoring.",
+      "remediation": "Enable Security Hub with the AWS Foundational Security Best Practices standard.",
+      "operator": "is_true",
+      "evidence": "aws.securityhub.enabled",
+      "mappings": {
+        "iso27001_2022": [
+          "A.8.16",
+          "A.8.8"
+        ],
+        "nist_csf_2_0": [
+          "DE.CM-09",
+          "ID.RA-01"
+        ],
+        "soc2_tsc_2017": [
+          "CC7.1",
+          "CC4.1"
+        ]
+      }
+    },
+    "AWS-13": {
+      "rationale": "Without managed backups, ransomware or accidental deletion can cause permanent data loss.",
+      "remediation": "Create AWS Backup plans covering production data stores, with cross account copies.",
+      "operator": "gte",
+      "evidence": "aws.backup.plan_count",
+      "mappings": {
+        "iso27001_2022": [
+          "A.8.13"
+        ],
+        "nist_csf_2_0": [
+          "PR.DS-11"
+        ],
+        "soc2_tsc_2017": [
+          "A1.2"
+        ]
+      }
+    },
+    "ATT-01": {
+      "rationale": "Policy is the foundation of the management system and must be current and approved.",
+      "remediation": "Review, update and obtain management approval of the information security policy.",
+      "operator": "age_days_lte",
+      "evidence": "attest.policy.infosec_policy_approved",
+      "mappings": {
+        "iso27001_2022": [
+          "A.5.1",
+          "5.2"
+        ],
+        "nist_csf_2_0": [
+          "GV.PO-01",
+          "GV.PO-02"
+        ],
+        "soc2_tsc_2017": [
+          "CC5.3"
+        ]
+      }
+    },
+    "ATT-02": {
+      "rationale": "Untrained staff are more likely to fall for phishing and mishandle data.",
+      "remediation": "Assign annual training, track completion and escalate overdue staff.",
+      "operator": "gte",
+      "evidence": "attest.people.training_completion_pct",
+      "mappings": {
+        "iso27001_2022": [
+          "A.6.3",
+          "7.3"
+        ],
+        "nist_csf_2_0": [
+          "PR.AT-01",
+          "PR.AT-02"
+        ],
+        "soc2_tsc_2017": [
+          "CC1.4",
+          "CC2.2"
+        ]
+      }
+    },
+    "ATT-03": {
+      "rationale": "Screening reduces insider risk for people with access to sensitive systems.",
+      "remediation": "Complete screening before access is granted, as allowed by local law.",
+      "operator": "gte",
+      "evidence": "attest.people.background_check_pct",
+      "mappings": {
+        "iso27001_2022": [
+          "A.6.1"
+        ],
+        "nist_csf_2_0": [
+          "GV.RR-04"
+        ],
+        "soc2_tsc_2017": [
+          "CC1.4"
+        ]
+      }
+    },
+    "ATT-04": {
+      "rationale": "Risk assessment drives control selection; stale assessments miss new threats.",
+      "remediation": "Perform and document a risk assessment and update the risk treatment plan.",
+      "operator": "age_days_lte",
+      "evidence": "attest.risk.last_assessment",
+      "mappings": {
+        "iso27001_2022": [
+          "6.1",
+          "8.2",
+          "8.3"
+        ],
+        "nist_csf_2_0": [
+          "ID.RA-05",
+          "ID.RA-04"
+        ],
+        "soc2_tsc_2017": [
+          "CC3.1",
+          "CC3.2"
+        ]
+      }
+    },
+    "ATT-05": {
+      "rationale": "Untested plans fail under pressure; exercises reveal gaps before a real incident.",
+      "remediation": "Run a tabletop exercise, record lessons learned and update the plan.",
+      "operator": "age_days_lte",
+      "evidence": "attest.ir.last_tabletop",
+      "mappings": {
+        "iso27001_2022": [
+          "A.5.24",
+          "A.5.26",
+          "A.5.27"
+        ],
+        "nist_csf_2_0": [
+          "ID.IM-04",
+          "ID.IM-02"
+        ],
+        "soc2_tsc_2017": [
+          "CC7.3",
+          "CC7.4"
+        ]
+      }
+    },
+    "ATT-06": {
+      "rationale": "Recovery objectives are only credible if restores have been demonstrated.",
+      "remediation": "Perform a documented restore and failover test against RTO and RPO targets.",
+      "operator": "age_days_lte",
+      "evidence": "attest.bcdr.last_test",
+      "mappings": {
+        "iso27001_2022": [
+          "A.5.29",
+          "A.5.30",
+          "A.8.14"
+        ],
+        "nist_csf_2_0": [
+          "PR.DS-11",
+          "PR.IR-03",
+          "ID.IM-02"
+        ],
+        "soc2_tsc_2017": [
+          "A1.3",
+          "CC7.5",
+          "CC9.1"
+        ]
+      }
+    },
+    "ATT-07": {
+      "rationale": "Periodic reviews catch privilege creep and orphaned accounts.",
+      "remediation": "Review access to in scope systems quarterly and record approvals and removals.",
+      "operator": "age_days_lte",
+      "evidence": "attest.access.last_review",
+      "mappings": {
+        "iso27001_2022": [
+          "A.5.18",
+          "A.8.2"
+        ],
+        "nist_csf_2_0": [
+          "PR.AA-05"
+        ],
+        "soc2_tsc_2017": [
+          "CC6.2",
+          "CC6.3"
+        ]
+      }
+    },
+    "ATT-08": {
+      "rationale": "Former employees with active access are a direct insider threat.",
+      "remediation": "Automate deprovisioning from the HR system of record and verify every termination.",
+      "operator": "gte",
+      "evidence": "attest.access.offboarding_within_sla_pct",
+      "mappings": {
+        "iso27001_2022": [
+          "A.5.18",
+          "A.6.5",
+          "A.5.11"
+        ],
+        "nist_csf_2_0": [
+          "PR.AA-05",
+          "PR.AA-01"
+        ],
+        "soc2_tsc_2017": [
+          "CC6.2",
+          "CC6.3"
+        ]
+      }
+    },
+    "ATT-09": {
+      "rationale": "Third parties with access to data extend your attack surface.",
+      "remediation": "Obtain SOC 2 or ISO 27001 reports or questionnaires for each critical vendor and track exceptions.",
+      "operator": "gte",
+      "evidence": "attest.vendor.critical_reviewed_pct",
+      "mappings": {
+        "iso27001_2022": [
+          "A.5.19",
+          "A.5.20",
+          "A.5.22"
+        ],
+        "nist_csf_2_0": [
+          "GV.SC-07",
+          "GV.SC-04"
+        ],
+        "soc2_tsc_2017": [
+          "CC9.2"
+        ]
+      }
+    },
+    "ATT-10": {
+      "rationale": "You cannot protect assets you do not know about.",
+      "remediation": "Reconcile the asset inventory with cloud, MDM and SaaS sources and assign owners.",
+      "operator": "age_days_lte",
+      "evidence": "attest.assets.inventory_reviewed",
+      "mappings": {
+        "iso27001_2022": [
+          "A.5.9"
+        ],
+        "nist_csf_2_0": [
+          "ID.AM-01",
+          "ID.AM-02"
+        ],
+        "soc2_tsc_2017": [
+          "CC6.1"
+        ]
+      }
+    },
+    "ATT-11": {
+      "rationale": "Classification determines handling, encryption and retention requirements.",
+      "remediation": "Publish a classification scheme with handling rules and label key data stores.",
+      "operator": "is_true",
+      "evidence": "attest.data.classification_policy",
+      "mappings": {
+        "iso27001_2022": [
+          "A.5.12",
+          "A.5.13"
+        ],
+        "nist_csf_2_0": [
+          "ID.AM-05"
+        ],
+        "soc2_tsc_2017": [
+          "C1.1"
+        ]
+      }
+    },
+    "ATT-12": {
+      "rationale": "Independent review verifies that controls operate as designed.",
+      "remediation": "Schedule an internal audit covering the ISMS scope and track findings to closure.",
+      "operator": "age_days_lte",
+      "evidence": "attest.governance.last_internal_audit",
+      "mappings": {
+        "iso27001_2022": [
+          "A.5.35",
+          "9.2"
+        ],
+        "nist_csf_2_0": [
+          "ID.IM-01"
+        ],
+        "soc2_tsc_2017": [
+          "CC4.1",
+          "CC4.2"
+        ]
+      }
+    },
+    "ATT-13": {
+      "rationale": "Leadership oversight keeps security aligned with business risk.",
+      "remediation": "Hold and minute a management review covering risks, metrics, audit results and resources.",
+      "operator": "age_days_lte",
+      "evidence": "attest.governance.last_management_review",
+      "mappings": {
+        "iso27001_2022": [
+          "9.3",
+          "5.1"
+        ],
+        "nist_csf_2_0": [
+          "GV.OV-01",
+          "GV.RR-01"
+        ],
+        "soc2_tsc_2017": [
+          "CC1.2"
+        ]
+      }
+    },
+    "ATT-14": {
+      "rationale": "Independent testing finds exploitable weaknesses that scanners miss.",
+      "remediation": "Commission a penetration test of in scope applications and infrastructure; remediate findings.",
+      "operator": "age_days_lte",
+      "evidence": "attest.testing.last_pentest",
+      "mappings": {
+        "iso27001_2022": [
+          "A.8.8",
+          "A.8.29"
+        ],
+        "nist_csf_2_0": [
+          "ID.RA-01",
+          "ID.IM-02"
+        ],
+        "soc2_tsc_2017": [
+          "CC4.1",
+          "CC7.1"
+        ]
+      }
+    },
+    "ATT-15": {
+      "rationale": "Cloud native organizations inherit physical and environmental controls from their providers and must review that evidence.",
+      "remediation": "Download and review the provider's current SOC 2 Type II and ISO 27001 certificate; note complementary user entity controls.",
+      "operator": "age_days_lte",
+      "evidence": "attest.vendor.cloud_provider_reports_reviewed",
+      "mappings": {
+        "iso27001_2022": [
+          "A.5.23",
+          "A.7.1",
+          "A.7.2",
+          "A.7.4",
+          "A.7.5"
+        ],
+        "nist_csf_2_0": [
+          "GV.SC-07",
+          "PR.IR-02"
+        ],
+        "soc2_tsc_2017": [
+          "CC6.4",
+          "CC9.2"
+        ]
+      }
+    },
+    "ATT-16": {
+      "rationale": "Data subjects must be told how their personal information is used.",
+      "remediation": "Review the privacy notice against actual processing activities and publish updates.",
+      "operator": "age_days_lte",
+      "evidence": "attest.privacy.notice_reviewed",
+      "mappings": {
+        "iso27001_2022": [
+          "A.5.34"
+        ],
+        "nist_csf_2_0": [
+          "GV.OC-03"
+        ],
+        "soc2_tsc_2017": [
+          "P1.1"
+        ]
+      }
+    },
+    "ATT-17": {
+      "rationale": "Weak or missing transport encryption exposes data to interception.",
+      "remediation": "Enforce TLS 1.2+ on all external endpoints and document the cryptography standard.",
+      "operator": "is_true",
+      "evidence": "attest.crypto.tls_standard_enforced",
+      "mappings": {
+        "iso27001_2022": [
+          "A.8.24",
+          "A.5.14"
+        ],
+        "nist_csf_2_0": [
+          "PR.DS-02"
+        ],
+        "soc2_tsc_2017": [
+          "CC6.7"
+        ]
+      }
+    },
+    "ATT-18": {
+      "rationale": "Someone must be accountable for the security program.",
+      "remediation": "Formally assign security program ownership (for example a CISO) with documented authority.",
+      "operator": "is_true",
+      "evidence": "attest.governance.security_owner_designated",
+      "mappings": {
+        "iso27001_2022": [
+          "A.5.2",
+          "5.3"
+        ],
+        "nist_csf_2_0": [
+          "GV.RR-02"
+        ],
+        "soc2_tsc_2017": [
+          "CC1.3"
+        ]
+      }
+    },
+    "ATT-19": {
+      "rationale": "Awareness of active threats informs prioritization of defenses.",
+      "remediation": "Subscribe to relevant feeds (for example CISA KEV and vendor advisories) and review them on a schedule.",
+      "operator": "is_true",
+      "evidence": "attest.risk.threat_intel_monitored",
+      "mappings": {
+        "iso27001_2022": [
+          "A.5.7",
+          "A.5.6"
+        ],
+        "nist_csf_2_0": [
+          "ID.RA-02"
+        ],
+        "soc2_tsc_2017": [
+          "CC3.2"
+        ]
+      }
+    },
+    "ATT-20": {
+      "rationale": "Lost or compromised laptops are a common source of data exposure.",
+      "remediation": "Enforce disk encryption and endpoint detection through MDM and report non compliant devices.",
+      "operator": "gte",
+      "evidence": "attest.endpoint.protected_pct",
+      "mappings": {
+        "iso27001_2022": [
+          "A.8.1",
+          "A.8.7"
+        ],
+        "nist_csf_2_0": [
+          "DE.CM-09",
+          "PR.PS-05"
+        ],
+        "soc2_tsc_2017": [
+          "CC6.8",
+          "CC6.1"
+        ]
+      }
+    },
+    "ATT-21": {
+      "rationale": "Capacity exhaustion is a common cause of outages.",
+      "remediation": "Monitor utilization of critical components and alert before thresholds are reached.",
+      "operator": "is_true",
+      "evidence": "attest.availability.capacity_monitoring",
+      "mappings": {
+        "iso27001_2022": [
+          "A.8.6"
+        ],
+        "nist_csf_2_0": [
+          "PR.IR-04"
+        ],
+        "soc2_tsc_2017": [
+          "A1.1"
+        ]
+      }
+    },
+    "ATT-22": {
+      "rationale": "Records of triage, root cause, containment and closure show the incident process operates, which auditors sample for SOC 2 Type II.",
+      "remediation": "For every security incident in the period, record triage, categorization, root cause, containment, eradication and closure. If there were none, attest 100 and keep the monitoring evidence.",
+      "operator": "gte",
+      "evidence": "attest.ir.incident_records_complete_pct",
+      "mappings": {
+        "iso27001_2022": [
+          "A.5.25",
+          "A.5.26",
+          "A.5.27",
+          "A.5.28"
+        ],
+        "nist_csf_2_0": [
+          "RS.MA-02",
+          "RS.MA-03",
+          "RS.AN-03",
+          "RS.MI-01",
+          "RS.MI-02",
+          "RC.RP-06"
+        ],
+        "soc2_tsc_2017": [
+          "CC7.3",
+          "CC7.4",
+          "CC7.5"
+        ]
+      }
+    }
+  },
+  "summary": {
+    "iso27001_2022": {
+      "label": "ISO/IEC 27001:2022",
+      "total": 93,
+      "assessed": 51,
+      "coverage": 0.5483870967741935,
+      "score": 0.6372549019607843,
+      "compliant": 27,
+      "partial": 11,
+      "non_compliant": 13,
+      "not_assessed": 42
+    },
+    "nist_csf_2_0": {
+      "label": "NIST CSF 2.0",
+      "total": 106,
+      "assessed": 44,
+      "coverage": 0.41509433962264153,
+      "score": 0.6931818181818182,
+      "compliant": 25,
+      "partial": 11,
+      "non_compliant": 8,
+      "not_assessed": 62
+    },
+    "soc2_tsc_2017": {
+      "label": "SOC 2 (TSC 2017)",
+      "total": 61,
+      "assessed": 30,
+      "coverage": 0.4918032786885246,
+      "score": 0.5833333333333334,
+      "compliant": 12,
+      "partial": 11,
+      "non_compliant": 7,
+      "not_assessed": 31
+    }
+  },
+  "iso_clauses": {
+    "total": 23,
+    "assessed": 9,
+    "coverage": 0.391304347826087,
+    "score": 0.7777777777777778,
+    "compliant": 7,
+    "partial": 0,
+    "non_compliant": 2,
+    "not_assessed": 14
+  },
+  "groups": {
+    "iso27001_2022": {
+      "Organizational": {
+        "total": 37,
+        "assessed": 26,
+        "coverage": 0.7027027027027027,
+        "score": 0.6538461538461539,
+        "compliant": 16,
+        "partial": 2,
+        "non_compliant": 8,
+        "not_assessed": 11
+      },
+      "People": {
+        "total": 8,
+        "assessed": 3,
+        "coverage": 0.375,
+        "score": 0.6666666666666666,
+        "compliant": 2,
+        "partial": 0,
+        "non_compliant": 1,
+        "not_assessed": 5
+      },
+      "Physical": {
+        "total": 14,
+        "assessed": 4,
+        "coverage": 0.2857142857142857,
+        "score": 1.0,
+        "compliant": 4,
+        "partial": 0,
+        "non_compliant": 0,
+        "not_assessed": 10
+      },
+      "Technological": {
+        "total": 34,
+        "assessed": 18,
+        "coverage": 0.5294117647058824,
+        "score": 0.5277777777777778,
+        "compliant": 5,
+        "partial": 9,
+        "non_compliant": 4,
+        "not_assessed": 16
+      }
+    },
+    "nist_csf_2_0": {
+      "GV": {
+        "total": 31,
+        "assessed": 9,
+        "coverage": 0.2903225806451613,
+        "score": 0.8333333333333334,
+        "compliant": 7,
+        "partial": 1,
+        "non_compliant": 1,
+        "not_assessed": 22
+      },
+      "ID": {
+        "total": 21,
+        "assessed": 11,
+        "coverage": 0.5238095238095238,
+        "score": 0.7272727272727273,
+        "compliant": 7,
+        "partial": 2,
+        "non_compliant": 2,
+        "not_assessed": 10
+      },
+      "PR": {
+        "total": 22,
+        "assessed": 15,
+        "coverage": 0.6818181818181818,
+        "score": 0.43333333333333335,
+        "compliant": 3,
+        "partial": 7,
+        "non_compliant": 5,
+        "not_assessed": 7
+      },
+      "DE": {
+        "total": 11,
+        "assessed": 3,
+        "coverage": 0.2727272727272727,
+        "score": 0.8333333333333334,
+        "compliant": 2,
+        "partial": 1,
+        "non_compliant": 0,
+        "not_assessed": 8
+      },
+      "RS": {
+        "total": 13,
+        "assessed": 5,
+        "coverage": 0.38461538461538464,
+        "score": 1.0,
+        "compliant": 5,
+        "partial": 0,
+        "non_compliant": 0,
+        "not_assessed": 8
+      },
+      "RC": {
+        "total": 8,
+        "assessed": 1,
+        "coverage": 0.125,
+        "score": 1.0,
+        "compliant": 1,
+        "partial": 0,
+        "non_compliant": 0,
+        "not_assessed": 7
+      }
+    },
+    "soc2_tsc_2017": {
+      "Security": {
+        "total": 33,
+        "assessed": 26,
+        "coverage": 0.7878787878787878,
+        "score": 0.6153846153846154,
+        "compliant": 11,
+        "partial": 10,
+        "non_compliant": 5,
+        "not_assessed": 7
+      },
+      "Availability": {
+        "total": 3,
+        "assessed": 2,
+        "coverage": 0.6666666666666666,
+        "score": 0.0,
+        "compliant": 0,
+        "partial": 0,
+        "non_compliant": 2,
+        "not_assessed": 1
+      },
+      "Confidentiality": {
+        "total": 2,
+        "assessed": 1,
+        "coverage": 0.5,
+        "score": 0.5,
+        "compliant": 0,
+        "partial": 1,
+        "non_compliant": 0,
+        "not_assessed": 1
+      },
+      "Processing Integrity": {
+        "total": 5,
+        "assessed": 0,
+        "coverage": 0.0,
+        "score": 0.0,
+        "compliant": 0,
+        "partial": 0,
+        "non_compliant": 0,
+        "not_assessed": 5
+      },
+      "Privacy": {
+        "total": 18,
+        "assessed": 1,
+        "coverage": 0.05555555555555555,
+        "score": 1.0,
+        "compliant": 1,
+        "partial": 0,
+        "non_compliant": 0,
+        "not_assessed": 17
+      }
+    },
+    "soc2_series": {
+      "CC1": {
+        "total": 5,
+        "assessed": 3,
+        "coverage": 0.6,
+        "score": 0.8333333333333334,
+        "compliant": 2,
+        "partial": 1,
+        "non_compliant": 0,
+        "not_assessed": 2
+      },
+      "CC2": {
+        "total": 3,
+        "assessed": 2,
+        "coverage": 0.6666666666666666,
+        "score": 0.5,
+        "compliant": 1,
+        "partial": 0,
+        "non_compliant": 1,
+        "not_assessed": 1
+      },
+      "CC3": {
+        "total": 4,
+        "assessed": 2,
+        "coverage": 0.5,
+        "score": 1.0,
+        "compliant": 2,
+        "partial": 0,
+        "non_compliant": 0,
+        "not_assessed": 2
+      },
+      "CC4": {
+        "total": 2,
+        "assessed": 2,
+        "coverage": 1.0,
+        "score": 0.25,
+        "compliant": 0,
+        "partial": 1,
+        "non_compliant": 1,
+        "not_assessed": 0
+      },
+      "CC5": {
+        "total": 3,
+        "assessed": 2,
+        "coverage": 0.6666666666666666,
+        "score": 1.0,
+        "compliant": 2,
+        "partial": 0,
+        "non_compliant": 0,
+        "not_assessed": 1
+      },
+      "CC6": {
+        "total": 8,
+        "assessed": 7,
+        "coverage": 0.875,
+        "score": 0.5,
+        "compliant": 2,
+        "partial": 3,
+        "non_compliant": 2,
+        "not_assessed": 1
+      },
+      "CC7": {
+        "total": 5,
+        "assessed": 5,
+        "coverage": 1.0,
+        "score": 0.7,
+        "compliant": 2,
+        "partial": 3,
+        "non_compliant": 0,
+        "not_assessed": 0
+      },
+      "CC8": {
+        "total": 1,
+        "assessed": 1,
+        "coverage": 1.0,
+        "score": 0.5,
+        "compliant": 0,
+        "partial": 1,
+        "non_compliant": 0,
+        "not_assessed": 0
+      },
+      "CC9": {
+        "total": 2,
+        "assessed": 2,
+        "coverage": 1.0,
+        "score": 0.25,
+        "compliant": 0,
+        "partial": 1,
+        "non_compliant": 1,
+        "not_assessed": 0
+      },
+      "A1": {
+        "total": 3,
+        "assessed": 2,
+        "coverage": 0.6666666666666666,
+        "score": 0.0,
+        "compliant": 0,
+        "partial": 0,
+        "non_compliant": 2,
+        "not_assessed": 1
+      },
+      "C1": {
+        "total": 2,
+        "assessed": 1,
+        "coverage": 0.5,
+        "score": 0.5,
+        "compliant": 0,
+        "partial": 1,
+        "non_compliant": 0,
+        "not_assessed": 1
+      },
+      "PI1": {
+        "total": 5,
+        "assessed": 0,
+        "coverage": 0.0,
+        "score": 0.0,
+        "compliant": 0,
+        "partial": 0,
+        "non_compliant": 0,
+        "not_assessed": 5
+      },
+      "P1": {
+        "total": 1,
+        "assessed": 1,
+        "coverage": 1.0,
+        "score": 1.0,
+        "compliant": 1,
+        "partial": 0,
+        "non_compliant": 0,
+        "not_assessed": 0
+      },
+      "P2": {
+        "total": 1,
+        "assessed": 0,
+        "coverage": 0.0,
+        "score": 0.0,
+        "compliant": 0,
+        "partial": 0,
+        "non_compliant": 0,
+        "not_assessed": 1
+      },
+      "P3": {
+        "total": 2,
+        "assessed": 0,
+        "coverage": 0.0,
+        "score": 0.0,
+        "compliant": 0,
+        "partial": 0,
+        "non_compliant": 0,
+        "not_assessed": 2
+      },
+      "P4": {
+        "total": 3,
+        "assessed": 0,
+        "coverage": 0.0,
+        "score": 0.0,
+        "compliant": 0,
+        "partial": 0,
+        "non_compliant": 0,
+        "not_assessed": 3
+      },
+      "P5": {
+        "total": 2,
+        "assessed": 0,
+        "coverage": 0.0,
+        "score": 0.0,
+        "compliant": 0,
+        "partial": 0,
+        "non_compliant": 0,
+        "not_assessed": 2
+      },
+      "P6": {
+        "total": 7,
+        "assessed": 0,
+        "coverage": 0.0,
+        "score": 0.0,
+        "compliant": 0,
+        "partial": 0,
+        "non_compliant": 0,
+        "not_assessed": 7
+      },
+      "P7": {
+        "total": 1,
+        "assessed": 0,
+        "coverage": 0.0,
+        "score": 0.0,
+        "compliant": 0,
+        "partial": 0,
+        "non_compliant": 0,
+        "not_assessed": 1
+      },
+      "P8": {
+        "total": 1,
+        "assessed": 0,
+        "coverage": 0.0,
+        "score": 0.0,
+        "compliant": 0,
+        "partial": 0,
+        "non_compliant": 0,
+        "not_assessed": 1
+      }
+    }
+  },
+  "controls": {
+    "iso27001_2022": [
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.5.1",
+        "title": "Policies for information security",
+        "group": "Organizational",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "ATT-01"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.5.2",
+        "title": "Information security roles and responsibilities",
+        "group": "Organizational",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "GH-06",
+          "ATT-18"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.5.3",
+        "title": "Segregation of duties",
+        "group": "Organizational",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "GH-02"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.5.4",
+        "title": "Management responsibilities",
+        "group": "Organizational",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.5.5",
+        "title": "Contact with authorities",
+        "group": "Organizational",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.5.6",
+        "title": "Contact with special interest groups",
+        "group": "Organizational",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [
+          "ATT-19"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.5.7",
+        "title": "Threat intelligence",
+        "group": "Organizational",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [
+          "ATT-19"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.5.8",
+        "title": "Information security in project management",
+        "group": "Organizational",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.5.9",
+        "title": "Inventory of information and other associated assets",
+        "group": "Organizational",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "AWS-11",
+          "ATT-10"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.5.10",
+        "title": "Acceptable use of information and other associated assets",
+        "group": "Organizational",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.5.11",
+        "title": "Return of assets",
+        "group": "Organizational",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "ATT-08"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.5.12",
+        "title": "Classification of information",
+        "group": "Organizational",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "ATT-11"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.5.13",
+        "title": "Labelling of information",
+        "group": "Organizational",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "ATT-11"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.5.14",
+        "title": "Information transfer",
+        "group": "Organizational",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "ATT-17"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.5.15",
+        "title": "Access control",
+        "group": "Organizational",
+        "kind": "control",
+        "status": "non_compliant",
+        "checks": [
+          "GH-12"
+        ],
+        "failing_checks": [
+          "GH-12"
+        ]
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.5.16",
+        "title": "Identity management",
+        "group": "Organizational",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.5.17",
+        "title": "Authentication information",
+        "group": "Organizational",
+        "kind": "control",
+        "status": "partial",
+        "checks": [
+          "GH-11",
+          "GH-16",
+          "AWS-02",
+          "AWS-04",
+          "AWS-05"
+        ],
+        "failing_checks": [
+          "AWS-04",
+          "AWS-05"
+        ]
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.5.18",
+        "title": "Access rights",
+        "group": "Organizational",
+        "kind": "control",
+        "status": "partial",
+        "checks": [
+          "AWS-05",
+          "ATT-07",
+          "ATT-08"
+        ],
+        "failing_checks": [
+          "AWS-05"
+        ]
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.5.19",
+        "title": "Information security in supplier relationships",
+        "group": "Organizational",
+        "kind": "control",
+        "status": "non_compliant",
+        "checks": [
+          "ATT-09"
+        ],
+        "failing_checks": [
+          "ATT-09"
+        ]
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.5.20",
+        "title": "Addressing information security within supplier agreements",
+        "group": "Organizational",
+        "kind": "control",
+        "status": "non_compliant",
+        "checks": [
+          "ATT-09"
+        ],
+        "failing_checks": [
+          "ATT-09"
+        ]
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.5.21",
+        "title": "Managing information security in the ICT supply chain",
+        "group": "Organizational",
+        "kind": "control",
+        "status": "non_compliant",
+        "checks": [
+          "GH-13"
+        ],
+        "failing_checks": [
+          "GH-13"
+        ]
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.5.22",
+        "title": "Monitoring, review and change management of supplier services",
+        "group": "Organizational",
+        "kind": "control",
+        "status": "non_compliant",
+        "checks": [
+          "ATT-09"
+        ],
+        "failing_checks": [
+          "ATT-09"
+        ]
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.5.23",
+        "title": "Information security for use of cloud services",
+        "group": "Organizational",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "ATT-15"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.5.24",
+        "title": "Information security incident management planning and preparation",
+        "group": "Organizational",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "ATT-05"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.5.25",
+        "title": "Assessment and decision on information security events",
+        "group": "Organizational",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "ATT-22"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.5.26",
+        "title": "Response to information security incidents",
+        "group": "Organizational",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "ATT-05",
+          "ATT-22"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.5.27",
+        "title": "Learning from information security incidents",
+        "group": "Organizational",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "ATT-05",
+          "ATT-22"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.5.28",
+        "title": "Collection of evidence",
+        "group": "Organizational",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "ATT-22"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.5.29",
+        "title": "Information security during disruption",
+        "group": "Organizational",
+        "kind": "control",
+        "status": "non_compliant",
+        "checks": [
+          "ATT-06"
+        ],
+        "failing_checks": [
+          "ATT-06"
+        ]
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.5.30",
+        "title": "ICT readiness for business continuity",
+        "group": "Organizational",
+        "kind": "control",
+        "status": "non_compliant",
+        "checks": [
+          "ATT-06"
+        ],
+        "failing_checks": [
+          "ATT-06"
+        ]
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.5.31",
+        "title": "Legal, statutory, regulatory and contractual requirements",
+        "group": "Organizational",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.5.32",
+        "title": "Intellectual property rights",
+        "group": "Organizational",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "GH-15"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.5.33",
+        "title": "Protection of records",
+        "group": "Organizational",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.5.34",
+        "title": "Privacy and protection of PII",
+        "group": "Organizational",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "ATT-16"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.5.35",
+        "title": "Independent review of information security",
+        "group": "Organizational",
+        "kind": "control",
+        "status": "non_compliant",
+        "checks": [
+          "ATT-12"
+        ],
+        "failing_checks": [
+          "ATT-12"
+        ]
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.5.36",
+        "title": "Compliance with policies, rules and standards for information security",
+        "group": "Organizational",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.5.37",
+        "title": "Documented operating procedures",
+        "group": "Organizational",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.6.1",
+        "title": "Screening",
+        "group": "People",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "ATT-03"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.6.2",
+        "title": "Terms and conditions of employment",
+        "group": "People",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.6.3",
+        "title": "Information security awareness, education and training",
+        "group": "People",
+        "kind": "control",
+        "status": "non_compliant",
+        "checks": [
+          "ATT-02"
+        ],
+        "failing_checks": [
+          "ATT-02"
+        ]
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.6.4",
+        "title": "Disciplinary process",
+        "group": "People",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.6.5",
+        "title": "Responsibilities after termination or change of employment",
+        "group": "People",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "ATT-08"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.6.6",
+        "title": "Confidentiality or non-disclosure agreements",
+        "group": "People",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.6.7",
+        "title": "Remote working",
+        "group": "People",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.6.8",
+        "title": "Information security event reporting",
+        "group": "People",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.7.1",
+        "title": "Physical security perimeters",
+        "group": "Physical",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "ATT-15"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.7.2",
+        "title": "Physical entry",
+        "group": "Physical",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "ATT-15"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.7.3",
+        "title": "Securing offices, rooms and facilities",
+        "group": "Physical",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.7.4",
+        "title": "Physical security monitoring",
+        "group": "Physical",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "ATT-15"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.7.5",
+        "title": "Protecting against physical and environmental threats",
+        "group": "Physical",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "ATT-15"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.7.6",
+        "title": "Working in secure areas",
+        "group": "Physical",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.7.7",
+        "title": "Clear desk and clear screen",
+        "group": "Physical",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.7.8",
+        "title": "Equipment siting and protection",
+        "group": "Physical",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.7.9",
+        "title": "Security of assets off-premises",
+        "group": "Physical",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.7.10",
+        "title": "Storage media",
+        "group": "Physical",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.7.11",
+        "title": "Supporting utilities",
+        "group": "Physical",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.7.12",
+        "title": "Cabling security",
+        "group": "Physical",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.7.13",
+        "title": "Equipment maintenance",
+        "group": "Physical",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.7.14",
+        "title": "Secure disposal or re-use of equipment",
+        "group": "Physical",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.8.1",
+        "title": "User endpoint devices",
+        "group": "Technological",
+        "kind": "control",
+        "status": "non_compliant",
+        "checks": [
+          "ATT-20"
+        ],
+        "failing_checks": [
+          "ATT-20"
+        ]
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.8.2",
+        "title": "Privileged access rights",
+        "group": "Technological",
+        "kind": "control",
+        "status": "partial",
+        "checks": [
+          "GH-12",
+          "AWS-01",
+          "AWS-02",
+          "ATT-07"
+        ],
+        "failing_checks": [
+          "GH-12"
+        ]
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.8.3",
+        "title": "Information access restriction",
+        "group": "Technological",
+        "kind": "control",
+        "status": "non_compliant",
+        "checks": [
+          "AWS-09"
+        ],
+        "failing_checks": [
+          "AWS-09"
+        ]
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.8.4",
+        "title": "Access to source code",
+        "group": "Technological",
+        "kind": "control",
+        "status": "partial",
+        "checks": [
+          "GH-01",
+          "GH-03",
+          "GH-06",
+          "GH-14"
+        ],
+        "failing_checks": [
+          "GH-14"
+        ]
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.8.5",
+        "title": "Secure authentication",
+        "group": "Technological",
+        "kind": "control",
+        "status": "partial",
+        "checks": [
+          "GH-16",
+          "AWS-01",
+          "AWS-03"
+        ],
+        "failing_checks": [
+          "AWS-03"
+        ]
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.8.6",
+        "title": "Capacity management",
+        "group": "Technological",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [
+          "ATT-21"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.8.7",
+        "title": "Protection against malware",
+        "group": "Technological",
+        "kind": "control",
+        "status": "partial",
+        "checks": [
+          "AWS-08",
+          "ATT-20"
+        ],
+        "failing_checks": [
+          "ATT-20"
+        ]
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.8.8",
+        "title": "Management of technical vulnerabilities",
+        "group": "Technological",
+        "kind": "control",
+        "status": "partial",
+        "checks": [
+          "GH-05",
+          "GH-07",
+          "GH-08",
+          "GH-10",
+          "AWS-12",
+          "ATT-14"
+        ],
+        "failing_checks": [
+          "GH-08",
+          "GH-10"
+        ]
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.8.9",
+        "title": "Configuration management",
+        "group": "Technological",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "AWS-11"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.8.10",
+        "title": "Information deletion",
+        "group": "Technological",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.8.11",
+        "title": "Data masking",
+        "group": "Technological",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.8.12",
+        "title": "Data leakage prevention",
+        "group": "Technological",
+        "kind": "control",
+        "status": "partial",
+        "checks": [
+          "GH-11",
+          "AWS-09"
+        ],
+        "failing_checks": [
+          "AWS-09"
+        ]
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.8.13",
+        "title": "Information backup",
+        "group": "Technological",
+        "kind": "control",
+        "status": "non_compliant",
+        "checks": [
+          "AWS-13"
+        ],
+        "failing_checks": [
+          "AWS-13"
+        ]
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.8.14",
+        "title": "Redundancy of information processing facilities",
+        "group": "Technological",
+        "kind": "control",
+        "status": "non_compliant",
+        "checks": [
+          "ATT-06"
+        ],
+        "failing_checks": [
+          "ATT-06"
+        ]
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.8.15",
+        "title": "Logging",
+        "group": "Technological",
+        "kind": "control",
+        "status": "partial",
+        "checks": [
+          "AWS-06",
+          "AWS-07"
+        ],
+        "failing_checks": [
+          "AWS-07"
+        ]
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.8.16",
+        "title": "Monitoring activities",
+        "group": "Technological",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "AWS-08",
+          "AWS-12"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.8.17",
+        "title": "Clock synchronization",
+        "group": "Technological",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.8.18",
+        "title": "Use of privileged utility programs",
+        "group": "Technological",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.8.19",
+        "title": "Installation of software on operational systems",
+        "group": "Technological",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.8.20",
+        "title": "Networks security",
+        "group": "Technological",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.8.21",
+        "title": "Security of network services",
+        "group": "Technological",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.8.22",
+        "title": "Segregation of networks",
+        "group": "Technological",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.8.23",
+        "title": "Web filtering",
+        "group": "Technological",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.8.24",
+        "title": "Use of cryptography",
+        "group": "Technological",
+        "kind": "control",
+        "status": "partial",
+        "checks": [
+          "GH-14",
+          "AWS-10",
+          "ATT-17"
+        ],
+        "failing_checks": [
+          "GH-14"
+        ]
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.8.25",
+        "title": "Secure development life cycle",
+        "group": "Technological",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "GH-09"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.8.26",
+        "title": "Application security requirements",
+        "group": "Technological",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.8.27",
+        "title": "Secure system architecture and engineering principles",
+        "group": "Technological",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.8.28",
+        "title": "Secure coding",
+        "group": "Technological",
+        "kind": "control",
+        "status": "partial",
+        "checks": [
+          "GH-02",
+          "GH-09",
+          "GH-10"
+        ],
+        "failing_checks": [
+          "GH-10"
+        ]
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.8.29",
+        "title": "Security testing in development and acceptance",
+        "group": "Technological",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "GH-04",
+          "GH-09",
+          "ATT-14"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.8.30",
+        "title": "Outsourced development",
+        "group": "Technological",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.8.31",
+        "title": "Separation of development, test and production environments",
+        "group": "Technological",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.8.32",
+        "title": "Change management",
+        "group": "Technological",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "GH-01",
+          "GH-02",
+          "GH-03",
+          "GH-04"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.8.33",
+        "title": "Test information",
+        "group": "Technological",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "A.8.34",
+        "title": "Protection of information systems during audit testing",
+        "group": "Technological",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "4.1",
+        "title": "Understanding the organization and its context",
+        "group": "Clause 4",
+        "kind": "clause",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "4.2",
+        "title": "Understanding the needs and expectations of interested parties",
+        "group": "Clause 4",
+        "kind": "clause",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "4.3",
+        "title": "Determining the scope of the information security management system",
+        "group": "Clause 4",
+        "kind": "clause",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "4.4",
+        "title": "Information security management system",
+        "group": "Clause 4",
+        "kind": "clause",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "5.1",
+        "title": "Leadership and commitment",
+        "group": "Clause 5",
+        "kind": "clause",
+        "status": "compliant",
+        "checks": [
+          "ATT-13"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "5.2",
+        "title": "Policy",
+        "group": "Clause 5",
+        "kind": "clause",
+        "status": "compliant",
+        "checks": [
+          "ATT-01"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "5.3",
+        "title": "Organizational roles, responsibilities and authorities",
+        "group": "Clause 5",
+        "kind": "clause",
+        "status": "compliant",
+        "checks": [
+          "ATT-18"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "6.1",
+        "title": "Actions to address risks and opportunities",
+        "group": "Clause 6",
+        "kind": "clause",
+        "status": "compliant",
+        "checks": [
+          "ATT-04"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "6.2",
+        "title": "Information security objectives and planning to achieve them",
+        "group": "Clause 6",
+        "kind": "clause",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "6.3",
+        "title": "Planning of changes",
+        "group": "Clause 6",
+        "kind": "clause",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "7.1",
+        "title": "Resources",
+        "group": "Clause 7",
+        "kind": "clause",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "7.2",
+        "title": "Competence",
+        "group": "Clause 7",
+        "kind": "clause",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "7.3",
+        "title": "Awareness",
+        "group": "Clause 7",
+        "kind": "clause",
+        "status": "non_compliant",
+        "checks": [
+          "ATT-02"
+        ],
+        "failing_checks": [
+          "ATT-02"
+        ]
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "7.4",
+        "title": "Communication",
+        "group": "Clause 7",
+        "kind": "clause",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "7.5",
+        "title": "Documented information",
+        "group": "Clause 7",
+        "kind": "clause",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "8.1",
+        "title": "Operational planning and control",
+        "group": "Clause 8",
+        "kind": "clause",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "8.2",
+        "title": "Information security risk assessment",
+        "group": "Clause 8",
+        "kind": "clause",
+        "status": "compliant",
+        "checks": [
+          "ATT-04"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "8.3",
+        "title": "Information security risk treatment",
+        "group": "Clause 8",
+        "kind": "clause",
+        "status": "compliant",
+        "checks": [
+          "ATT-04"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "9.1",
+        "title": "Monitoring, measurement, analysis and evaluation",
+        "group": "Clause 9",
+        "kind": "clause",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "9.2",
+        "title": "Internal audit",
+        "group": "Clause 9",
+        "kind": "clause",
+        "status": "non_compliant",
+        "checks": [
+          "ATT-12"
+        ],
+        "failing_checks": [
+          "ATT-12"
+        ]
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "9.3",
+        "title": "Management review",
+        "group": "Clause 9",
+        "kind": "clause",
+        "status": "compliant",
+        "checks": [
+          "ATT-13"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "10.1",
+        "title": "Continual improvement",
+        "group": "Clause 10",
+        "kind": "clause",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "iso27001_2022",
+        "control_id": "10.2",
+        "title": "Nonconformity and corrective action",
+        "group": "Clause 10",
+        "kind": "clause",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      }
+    ],
+    "nist_csf_2_0": [
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "GV.OC-01",
+        "title": "The organizational mission is understood and informs cybersecurity risk management",
+        "group": "GV",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "GV.OC-02",
+        "title": "Internal and external stakeholders are understood, and their needs and expectations regarding cybersecurity risk management are understood and considered",
+        "group": "GV",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "GV.OC-03",
+        "title": "Legal, regulatory, and contractual requirements regarding cybersecurity - including privacy and civil liberties obligations - are understood and managed",
+        "group": "GV",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "GH-15",
+          "ATT-16"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "GV.OC-04",
+        "title": "Critical objectives, capabilities, and services that stakeholders depend on or expect from the organization are understood and communicated",
+        "group": "GV",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "GV.OC-05",
+        "title": "Outcomes, capabilities, and services that the organization depends on are understood and communicated",
+        "group": "GV",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "GV.RM-01",
+        "title": "Risk management objectives are established and agreed to by organizational stakeholders",
+        "group": "GV",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "GV.RM-02",
+        "title": "Risk appetite and risk tolerance statements are established, communicated, and maintained",
+        "group": "GV",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "GV.RM-03",
+        "title": "Cybersecurity risk management activities and outcomes are included in enterprise risk management processes",
+        "group": "GV",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "GV.RM-04",
+        "title": "Strategic direction that describes appropriate risk response options is established and communicated",
+        "group": "GV",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "GV.RM-05",
+        "title": "Lines of communication across the organization are established for cybersecurity risks, including risks from suppliers and other third parties",
+        "group": "GV",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "GV.RM-06",
+        "title": "A standardized method for calculating, documenting, categorizing, and prioritizing cybersecurity risks is established and communicated",
+        "group": "GV",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "GV.RM-07",
+        "title": "Strategic opportunities (i.e., positive risks) are characterized and are included in organizational cybersecurity risk discussions",
+        "group": "GV",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "GV.RR-01",
+        "title": "Organizational leadership is responsible and accountable for cybersecurity risk and fosters a culture that is risk-aware, ethical, and continually improving",
+        "group": "GV",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "ATT-13"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "GV.RR-02",
+        "title": "Roles, responsibilities, and authorities related to cybersecurity risk management are established, communicated, understood, and enforced",
+        "group": "GV",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "GH-06",
+          "ATT-18"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "GV.RR-03",
+        "title": "Adequate resources are allocated commensurate with the cybersecurity risk strategy, roles, responsibilities, and policies",
+        "group": "GV",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "GV.RR-04",
+        "title": "Cybersecurity is included in human resources practices",
+        "group": "GV",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "ATT-03"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "GV.PO-01",
+        "title": "Policy for managing cybersecurity risks is established based on organizational context, cybersecurity strategy, and priorities and is communicated and enforced",
+        "group": "GV",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "ATT-01"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "GV.PO-02",
+        "title": "Policy for managing cybersecurity risks is reviewed, updated, communicated, and enforced to reflect changes in requirements, threats, technology, and organizational mission",
+        "group": "GV",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "ATT-01"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "GV.OV-01",
+        "title": "Cybersecurity risk management strategy outcomes are reviewed to inform and adjust strategy and direction",
+        "group": "GV",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "ATT-13"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "GV.OV-02",
+        "title": "The cybersecurity risk management strategy is reviewed and adjusted to ensure coverage of organizational requirements and risks",
+        "group": "GV",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "GV.OV-03",
+        "title": "Organizational cybersecurity risk management performance is evaluated and reviewed for adjustments needed",
+        "group": "GV",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "GV.SC-01",
+        "title": "A cybersecurity supply chain risk management program, strategy, objectives, policies, and processes are established and agreed to by organizational stakeholders",
+        "group": "GV",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "GV.SC-02",
+        "title": "Cybersecurity roles and responsibilities for suppliers, customers, and partners are established, communicated, and coordinated internally and externally",
+        "group": "GV",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "GV.SC-03",
+        "title": "Cybersecurity supply chain risk management is integrated into cybersecurity and enterprise risk management, risk assessment, and improvement processes",
+        "group": "GV",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "GV.SC-04",
+        "title": "Suppliers are known and prioritized by criticality",
+        "group": "GV",
+        "kind": "control",
+        "status": "non_compliant",
+        "checks": [
+          "ATT-09"
+        ],
+        "failing_checks": [
+          "ATT-09"
+        ]
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "GV.SC-05",
+        "title": "Requirements to address cybersecurity risks in supply chains are established, prioritized, and integrated into contracts and other types of agreements with suppliers and other relevant third parties",
+        "group": "GV",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "GV.SC-06",
+        "title": "Planning and due diligence are performed to reduce risks before entering into formal supplier or other third-party relationships",
+        "group": "GV",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "GV.SC-07",
+        "title": "The risks posed by a supplier, their products and services, and other third parties are understood, recorded, prioritized, assessed, responded to, and monitored over the course of the relationship",
+        "group": "GV",
+        "kind": "control",
+        "status": "partial",
+        "checks": [
+          "GH-13",
+          "ATT-09",
+          "ATT-15"
+        ],
+        "failing_checks": [
+          "GH-13",
+          "ATT-09"
+        ]
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "GV.SC-08",
+        "title": "Relevant suppliers and other third parties are included in incident planning, response, and recovery activities",
+        "group": "GV",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "GV.SC-09",
+        "title": "Supply chain security practices are integrated into cybersecurity and enterprise risk management programs, and their performance is monitored throughout the technology product and service life cycle",
+        "group": "GV",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "GV.SC-10",
+        "title": "Cybersecurity supply chain risk management plans include provisions for activities that occur after the conclusion of a partnership or service agreement",
+        "group": "GV",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "ID.AM-01",
+        "title": "Inventories of hardware managed by the organization are maintained",
+        "group": "ID",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "ATT-10"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "ID.AM-02",
+        "title": "Inventories of software, services, and systems managed by the organization are maintained",
+        "group": "ID",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "AWS-11",
+          "ATT-10"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "ID.AM-03",
+        "title": "Representations of the organization's authorized network communication and internal and external network data flows are maintained",
+        "group": "ID",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "ID.AM-04",
+        "title": "Inventories of services provided by suppliers are maintained",
+        "group": "ID",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "ID.AM-05",
+        "title": "Assets are prioritized based on classification, criticality, resources, and impact on the mission",
+        "group": "ID",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "ATT-11"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "ID.AM-07",
+        "title": "Inventories of data and corresponding metadata for designated data types are maintained",
+        "group": "ID",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "ID.AM-08",
+        "title": "Systems, hardware, software, services, and data are managed throughout their life cycles",
+        "group": "ID",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "ID.RA-01",
+        "title": "Vulnerabilities in assets are identified, validated, and recorded",
+        "group": "ID",
+        "kind": "control",
+        "status": "partial",
+        "checks": [
+          "GH-07",
+          "GH-08",
+          "GH-09",
+          "GH-10",
+          "AWS-12",
+          "ATT-14"
+        ],
+        "failing_checks": [
+          "GH-08",
+          "GH-10"
+        ]
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "ID.RA-02",
+        "title": "Cyber threat intelligence is received from information sharing forums and sources",
+        "group": "ID",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [
+          "ATT-19"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "ID.RA-03",
+        "title": "Internal and external threats to the organization are identified and recorded",
+        "group": "ID",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "ID.RA-04",
+        "title": "Potential impacts and likelihoods of threats exploiting vulnerabilities are identified and recorded",
+        "group": "ID",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "ATT-04"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "ID.RA-05",
+        "title": "Threats, vulnerabilities, likelihoods, and impacts are used to understand inherent risk and inform risk response prioritization",
+        "group": "ID",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "ATT-04"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "ID.RA-06",
+        "title": "Risk responses are chosen, prioritized, planned, tracked, and communicated",
+        "group": "ID",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "ID.RA-07",
+        "title": "Changes and exceptions are managed, assessed for risk impact, recorded, and tracked",
+        "group": "ID",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "ID.RA-08",
+        "title": "Processes for receiving, analyzing, and responding to vulnerability disclosures are established",
+        "group": "ID",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "GH-05"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "ID.RA-09",
+        "title": "The authenticity and integrity of hardware and software are assessed prior to acquisition and use",
+        "group": "ID",
+        "kind": "control",
+        "status": "non_compliant",
+        "checks": [
+          "GH-13",
+          "GH-14"
+        ],
+        "failing_checks": [
+          "GH-13",
+          "GH-14"
+        ]
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "ID.RA-10",
+        "title": "Critical suppliers are assessed prior to acquisition",
+        "group": "ID",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "ID.IM-01",
+        "title": "Improvements are identified from evaluations",
+        "group": "ID",
+        "kind": "control",
+        "status": "non_compliant",
+        "checks": [
+          "ATT-12"
+        ],
+        "failing_checks": [
+          "ATT-12"
+        ]
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "ID.IM-02",
+        "title": "Improvements are identified from security tests and exercises, including those done in coordination with suppliers and relevant third parties",
+        "group": "ID",
+        "kind": "control",
+        "status": "partial",
+        "checks": [
+          "ATT-05",
+          "ATT-06",
+          "ATT-14"
+        ],
+        "failing_checks": [
+          "ATT-06"
+        ]
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "ID.IM-03",
+        "title": "Improvements are identified from execution of operational processes, procedures, and activities",
+        "group": "ID",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "ID.IM-04",
+        "title": "Incident response plans and other cybersecurity plans that affect operations are established, communicated, maintained, and improved",
+        "group": "ID",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "ATT-05"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "PR.AA-01",
+        "title": "Identities and credentials for authorized users, services, and hardware are managed by the organization",
+        "group": "PR",
+        "kind": "control",
+        "status": "partial",
+        "checks": [
+          "GH-11",
+          "AWS-02",
+          "AWS-04",
+          "AWS-05",
+          "ATT-08"
+        ],
+        "failing_checks": [
+          "AWS-04",
+          "AWS-05"
+        ]
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "PR.AA-02",
+        "title": "Identities are proofed and bound to credentials based on the context of interactions",
+        "group": "PR",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "PR.AA-03",
+        "title": "Users, services, and hardware are authenticated",
+        "group": "PR",
+        "kind": "control",
+        "status": "partial",
+        "checks": [
+          "GH-16",
+          "AWS-01",
+          "AWS-03"
+        ],
+        "failing_checks": [
+          "AWS-03"
+        ]
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "PR.AA-04",
+        "title": "Identity assertions are protected, conveyed, and verified",
+        "group": "PR",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "PR.AA-05",
+        "title": "Access permissions, entitlements, and authorizations are defined in a policy, managed, enforced, and reviewed, and incorporate the principles of least privilege and separation of duties",
+        "group": "PR",
+        "kind": "control",
+        "status": "partial",
+        "checks": [
+          "GH-02",
+          "GH-12",
+          "AWS-02",
+          "AWS-09",
+          "ATT-07",
+          "ATT-08"
+        ],
+        "failing_checks": [
+          "GH-12",
+          "AWS-09"
+        ]
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "PR.AA-06",
+        "title": "Physical access to assets is managed, monitored, and enforced commensurate with risk",
+        "group": "PR",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "PR.AT-01",
+        "title": "Personnel are provided with awareness and training so that they possess the knowledge and skills to perform general tasks with cybersecurity risks in mind",
+        "group": "PR",
+        "kind": "control",
+        "status": "non_compliant",
+        "checks": [
+          "ATT-02"
+        ],
+        "failing_checks": [
+          "ATT-02"
+        ]
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "PR.AT-02",
+        "title": "Individuals in specialized roles are provided with awareness and training so that they possess the knowledge and skills to perform relevant tasks with cybersecurity risks in mind",
+        "group": "PR",
+        "kind": "control",
+        "status": "non_compliant",
+        "checks": [
+          "ATT-02"
+        ],
+        "failing_checks": [
+          "ATT-02"
+        ]
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "PR.DS-01",
+        "title": "The confidentiality, integrity, and availability of data-at-rest are protected",
+        "group": "PR",
+        "kind": "control",
+        "status": "partial",
+        "checks": [
+          "GH-03",
+          "AWS-07",
+          "AWS-09",
+          "AWS-10"
+        ],
+        "failing_checks": [
+          "AWS-07",
+          "AWS-09"
+        ]
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "PR.DS-02",
+        "title": "The confidentiality, integrity, and availability of data-in-transit are protected",
+        "group": "PR",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "ATT-17"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "PR.DS-10",
+        "title": "The confidentiality, integrity, and availability of data-in-use are protected",
+        "group": "PR",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "PR.DS-11",
+        "title": "Backups of data are created, protected, maintained, and tested",
+        "group": "PR",
+        "kind": "control",
+        "status": "non_compliant",
+        "checks": [
+          "AWS-13",
+          "ATT-06"
+        ],
+        "failing_checks": [
+          "AWS-13",
+          "ATT-06"
+        ]
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "PR.PS-01",
+        "title": "Configuration management practices are established and applied",
+        "group": "PR",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "GH-01",
+          "GH-03",
+          "AWS-11"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "PR.PS-02",
+        "title": "Software is maintained, replaced, and removed commensurate with risk",
+        "group": "PR",
+        "kind": "control",
+        "status": "partial",
+        "checks": [
+          "GH-07",
+          "GH-08"
+        ],
+        "failing_checks": [
+          "GH-08"
+        ]
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "PR.PS-03",
+        "title": "Hardware is maintained, replaced, and removed commensurate with risk",
+        "group": "PR",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "PR.PS-04",
+        "title": "Log records are generated and made available for continuous monitoring",
+        "group": "PR",
+        "kind": "control",
+        "status": "partial",
+        "checks": [
+          "AWS-06",
+          "AWS-07"
+        ],
+        "failing_checks": [
+          "AWS-07"
+        ]
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "PR.PS-05",
+        "title": "Installation and execution of unauthorized software are prevented",
+        "group": "PR",
+        "kind": "control",
+        "status": "non_compliant",
+        "checks": [
+          "ATT-20"
+        ],
+        "failing_checks": [
+          "ATT-20"
+        ]
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "PR.PS-06",
+        "title": "Secure software development practices are integrated, and their performance is monitored throughout the software development life cycle",
+        "group": "PR",
+        "kind": "control",
+        "status": "partial",
+        "checks": [
+          "GH-02",
+          "GH-04",
+          "GH-09",
+          "GH-10"
+        ],
+        "failing_checks": [
+          "GH-10"
+        ]
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "PR.IR-01",
+        "title": "Networks and environments are protected from unauthorized logical access and usage",
+        "group": "PR",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "PR.IR-02",
+        "title": "The organization's technology assets are protected from environmental threats",
+        "group": "PR",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "ATT-15"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "PR.IR-03",
+        "title": "Mechanisms are implemented to achieve resilience requirements in normal and adverse situations",
+        "group": "PR",
+        "kind": "control",
+        "status": "non_compliant",
+        "checks": [
+          "ATT-06"
+        ],
+        "failing_checks": [
+          "ATT-06"
+        ]
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "PR.IR-04",
+        "title": "Adequate resource capacity to ensure availability is maintained",
+        "group": "PR",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [
+          "ATT-21"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "DE.CM-01",
+        "title": "Networks and network services are monitored to find potentially adverse events",
+        "group": "DE",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "AWS-08"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "DE.CM-02",
+        "title": "The physical environment is monitored to find potentially adverse events",
+        "group": "DE",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "DE.CM-03",
+        "title": "Personnel activity and technology usage are monitored to find potentially adverse events",
+        "group": "DE",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "DE.CM-06",
+        "title": "External service provider activities and services are monitored to find potentially adverse events",
+        "group": "DE",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "DE.CM-09",
+        "title": "Computing hardware and software, runtime environments, and their data are monitored to find potentially adverse events",
+        "group": "DE",
+        "kind": "control",
+        "status": "partial",
+        "checks": [
+          "GH-11",
+          "AWS-08",
+          "AWS-12",
+          "ATT-20"
+        ],
+        "failing_checks": [
+          "ATT-20"
+        ]
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "DE.AE-02",
+        "title": "Potentially adverse events are analyzed to better understand associated activities",
+        "group": "DE",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "AWS-08"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "DE.AE-03",
+        "title": "Information is correlated from multiple sources",
+        "group": "DE",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "DE.AE-04",
+        "title": "The estimated impact and scope of adverse events are understood",
+        "group": "DE",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "DE.AE-06",
+        "title": "Information on adverse events is provided to authorized staff and tools",
+        "group": "DE",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "DE.AE-07",
+        "title": "Cyber threat intelligence and other contextual information are integrated into the analysis",
+        "group": "DE",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "DE.AE-08",
+        "title": "Incidents are declared when adverse events meet the defined incident criteria",
+        "group": "DE",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "RS.MA-01",
+        "title": "The incident response plan is executed in coordination with relevant third parties once an incident is declared",
+        "group": "RS",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "RS.MA-02",
+        "title": "Incident reports are triaged and validated",
+        "group": "RS",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "ATT-22"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "RS.MA-03",
+        "title": "Incidents are categorized and prioritized",
+        "group": "RS",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "ATT-22"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "RS.MA-04",
+        "title": "Incidents are escalated or elevated as needed",
+        "group": "RS",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "RS.MA-05",
+        "title": "The criteria for initiating incident recovery are applied",
+        "group": "RS",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "RS.AN-03",
+        "title": "Analysis is performed to establish what has taken place during an incident and the root cause of the incident",
+        "group": "RS",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "ATT-22"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "RS.AN-06",
+        "title": "Actions performed during an investigation are recorded, and the records' integrity and provenance are preserved",
+        "group": "RS",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "RS.AN-07",
+        "title": "Incident data and metadata are collected, and their integrity and provenance are preserved",
+        "group": "RS",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "RS.AN-08",
+        "title": "An incident's magnitude is estimated and validated",
+        "group": "RS",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "RS.CO-02",
+        "title": "Internal and external stakeholders are notified of incidents",
+        "group": "RS",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "RS.CO-03",
+        "title": "Information is shared with designated internal and external stakeholders",
+        "group": "RS",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "RS.MI-01",
+        "title": "Incidents are contained",
+        "group": "RS",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "ATT-22"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "RS.MI-02",
+        "title": "Incidents are eradicated",
+        "group": "RS",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "ATT-22"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "RC.RP-01",
+        "title": "The recovery portion of the incident response plan is executed once initiated from the incident response process",
+        "group": "RC",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "RC.RP-02",
+        "title": "Recovery actions are selected, scoped, prioritized, and performed",
+        "group": "RC",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "RC.RP-03",
+        "title": "The integrity of backups and other restoration assets is verified before using them for restoration",
+        "group": "RC",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "RC.RP-04",
+        "title": "Critical mission functions and cybersecurity risk management are considered to establish post-incident operational norms",
+        "group": "RC",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "RC.RP-05",
+        "title": "The integrity of restored assets is verified, systems and services are restored, and normal operating status is confirmed",
+        "group": "RC",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "RC.RP-06",
+        "title": "The end of incident recovery is declared based on criteria, and incident-related documentation is completed",
+        "group": "RC",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "ATT-22"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "RC.CO-03",
+        "title": "Recovery activities and progress in restoring operational capabilities are communicated to designated internal and external stakeholders",
+        "group": "RC",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "nist_csf_2_0",
+        "control_id": "RC.CO-04",
+        "title": "Public updates on incident recovery are shared using approved methods and messaging",
+        "group": "RC",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      }
+    ],
+    "soc2_tsc_2017": [
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "CC1.1",
+        "title": "Demonstrates a commitment to integrity and ethical values",
+        "group": "Security",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "CC1.2",
+        "title": "Board exercises independent oversight of internal control",
+        "group": "Security",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "ATT-13"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "CC1.3",
+        "title": "Management establishes structures, reporting lines, authorities and responsibilities",
+        "group": "Security",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "GH-06",
+          "ATT-18"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "CC1.4",
+        "title": "Attracts, develops and retains competent individuals",
+        "group": "Security",
+        "kind": "control",
+        "status": "partial",
+        "checks": [
+          "ATT-02",
+          "ATT-03"
+        ],
+        "failing_checks": [
+          "ATT-02"
+        ]
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "CC1.5",
+        "title": "Holds individuals accountable for internal control responsibilities",
+        "group": "Security",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "CC2.1",
+        "title": "Obtains or generates and uses relevant, quality information",
+        "group": "Security",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "CC2.2",
+        "title": "Communicates internal control information internally",
+        "group": "Security",
+        "kind": "control",
+        "status": "non_compliant",
+        "checks": [
+          "ATT-02"
+        ],
+        "failing_checks": [
+          "ATT-02"
+        ]
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "CC2.3",
+        "title": "Communicates with external parties about internal control matters",
+        "group": "Security",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "GH-05"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "CC3.1",
+        "title": "Specifies objectives clearly enough to identify and assess risks",
+        "group": "Security",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "ATT-04"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "CC3.2",
+        "title": "Identifies and analyzes risks to the achievement of objectives",
+        "group": "Security",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "ATT-04",
+          "ATT-19"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "CC3.3",
+        "title": "Considers the potential for fraud when assessing risks",
+        "group": "Security",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "CC3.4",
+        "title": "Identifies and assesses changes that could significantly affect internal control",
+        "group": "Security",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "CC4.1",
+        "title": "Performs ongoing and/or separate evaluations of internal control",
+        "group": "Security",
+        "kind": "control",
+        "status": "partial",
+        "checks": [
+          "AWS-12",
+          "ATT-12",
+          "ATT-14"
+        ],
+        "failing_checks": [
+          "ATT-12"
+        ]
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "CC4.2",
+        "title": "Evaluates and communicates internal control deficiencies in a timely manner",
+        "group": "Security",
+        "kind": "control",
+        "status": "non_compliant",
+        "checks": [
+          "ATT-12"
+        ],
+        "failing_checks": [
+          "ATT-12"
+        ]
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "CC5.1",
+        "title": "Selects and develops control activities that mitigate risks",
+        "group": "Security",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "CC5.2",
+        "title": "Selects and develops general control activities over technology",
+        "group": "Security",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "GH-02"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "CC5.3",
+        "title": "Deploys control activities through policies and procedures",
+        "group": "Security",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "ATT-01"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "CC6.1",
+        "title": "Implements logical access security software, infrastructure and architectures",
+        "group": "Security",
+        "kind": "control",
+        "status": "partial",
+        "checks": [
+          "GH-11",
+          "GH-16",
+          "AWS-01",
+          "AWS-02",
+          "AWS-03",
+          "AWS-04",
+          "AWS-05",
+          "AWS-09",
+          "AWS-10",
+          "ATT-10",
+          "ATT-20"
+        ],
+        "failing_checks": [
+          "AWS-03",
+          "AWS-04",
+          "AWS-05",
+          "AWS-09",
+          "ATT-20"
+        ]
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "CC6.2",
+        "title": "Registers and authorizes users before granting access; removes access when no longer authorized",
+        "group": "Security",
+        "kind": "control",
+        "status": "partial",
+        "checks": [
+          "AWS-05",
+          "ATT-07",
+          "ATT-08"
+        ],
+        "failing_checks": [
+          "AWS-05"
+        ]
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "CC6.3",
+        "title": "Authorizes, modifies or removes access based on roles, least privilege and segregation of duties",
+        "group": "Security",
+        "kind": "control",
+        "status": "partial",
+        "checks": [
+          "GH-12",
+          "AWS-02",
+          "ATT-07",
+          "ATT-08"
+        ],
+        "failing_checks": [
+          "GH-12"
+        ]
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "CC6.4",
+        "title": "Restricts physical access to facilities and protected information assets",
+        "group": "Security",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "ATT-15"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "CC6.5",
+        "title": "Removes protections from physical assets only after data can no longer be recovered",
+        "group": "Security",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "CC6.6",
+        "title": "Implements logical access measures against threats from outside system boundaries",
+        "group": "Security",
+        "kind": "control",
+        "status": "non_compliant",
+        "checks": [
+          "AWS-09"
+        ],
+        "failing_checks": [
+          "AWS-09"
+        ]
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "CC6.7",
+        "title": "Restricts and protects the transmission, movement and removal of information",
+        "group": "Security",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "ATT-17"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "CC6.8",
+        "title": "Prevents or detects and acts on unauthorized or malicious software",
+        "group": "Security",
+        "kind": "control",
+        "status": "non_compliant",
+        "checks": [
+          "ATT-20"
+        ],
+        "failing_checks": [
+          "ATT-20"
+        ]
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "CC7.1",
+        "title": "Uses detection and monitoring procedures to identify configuration changes and new vulnerabilities",
+        "group": "Security",
+        "kind": "control",
+        "status": "partial",
+        "checks": [
+          "GH-07",
+          "GH-08",
+          "GH-09",
+          "GH-10",
+          "AWS-11",
+          "AWS-12",
+          "ATT-14"
+        ],
+        "failing_checks": [
+          "GH-08",
+          "GH-10"
+        ]
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "CC7.2",
+        "title": "Monitors system components for anomalies indicative of malicious acts, disasters and errors",
+        "group": "Security",
+        "kind": "control",
+        "status": "partial",
+        "checks": [
+          "AWS-06",
+          "AWS-07",
+          "AWS-08"
+        ],
+        "failing_checks": [
+          "AWS-07"
+        ]
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "CC7.3",
+        "title": "Evaluates security events to determine whether they are security incidents",
+        "group": "Security",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "ATT-05",
+          "ATT-22"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "CC7.4",
+        "title": "Responds to security incidents through a defined incident response program",
+        "group": "Security",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "ATT-05",
+          "ATT-22"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "CC7.5",
+        "title": "Identifies, develops and implements activities to recover from security incidents",
+        "group": "Security",
+        "kind": "control",
+        "status": "partial",
+        "checks": [
+          "ATT-06",
+          "ATT-22"
+        ],
+        "failing_checks": [
+          "ATT-06"
+        ]
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "CC8.1",
+        "title": "Authorizes, designs, develops, tests, approves and implements changes",
+        "group": "Security",
+        "kind": "control",
+        "status": "partial",
+        "checks": [
+          "GH-01",
+          "GH-02",
+          "GH-03",
+          "GH-04",
+          "GH-09",
+          "GH-13",
+          "GH-14"
+        ],
+        "failing_checks": [
+          "GH-13",
+          "GH-14"
+        ]
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "CC9.1",
+        "title": "Identifies, selects and develops risk mitigation for business disruptions",
+        "group": "Security",
+        "kind": "control",
+        "status": "non_compliant",
+        "checks": [
+          "ATT-06"
+        ],
+        "failing_checks": [
+          "ATT-06"
+        ]
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "CC9.2",
+        "title": "Assesses and manages risks associated with vendors and business partners",
+        "group": "Security",
+        "kind": "control",
+        "status": "partial",
+        "checks": [
+          "GH-13",
+          "ATT-09",
+          "ATT-15"
+        ],
+        "failing_checks": [
+          "GH-13",
+          "ATT-09"
+        ]
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "A1.1",
+        "title": "Maintains, monitors and evaluates processing capacity to meet availability objectives",
+        "group": "Availability",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [
+          "ATT-21"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "A1.2",
+        "title": "Manages environmental protections, backup processes and recovery infrastructure",
+        "group": "Availability",
+        "kind": "control",
+        "status": "non_compliant",
+        "checks": [
+          "AWS-13"
+        ],
+        "failing_checks": [
+          "AWS-13"
+        ]
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "A1.3",
+        "title": "Tests recovery plan procedures",
+        "group": "Availability",
+        "kind": "control",
+        "status": "non_compliant",
+        "checks": [
+          "ATT-06"
+        ],
+        "failing_checks": [
+          "ATT-06"
+        ]
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "C1.1",
+        "title": "Identifies and maintains confidential information",
+        "group": "Confidentiality",
+        "kind": "control",
+        "status": "partial",
+        "checks": [
+          "AWS-09",
+          "AWS-10",
+          "ATT-11"
+        ],
+        "failing_checks": [
+          "AWS-09"
+        ]
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "C1.2",
+        "title": "Disposes of confidential information",
+        "group": "Confidentiality",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "PI1.1",
+        "title": "Obtains and communicates relevant information about processing objectives and specifications",
+        "group": "Processing Integrity",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "PI1.2",
+        "title": "Implements policies and procedures over system inputs",
+        "group": "Processing Integrity",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "PI1.3",
+        "title": "Implements policies and procedures over system processing",
+        "group": "Processing Integrity",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "PI1.4",
+        "title": "Delivers outputs completely, accurately and timely",
+        "group": "Processing Integrity",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "PI1.5",
+        "title": "Stores inputs, items in processing and outputs completely, accurately and timely",
+        "group": "Processing Integrity",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "P1.1",
+        "title": "Provides notice to data subjects about privacy practices",
+        "group": "Privacy",
+        "kind": "control",
+        "status": "compliant",
+        "checks": [
+          "ATT-16"
+        ],
+        "failing_checks": []
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "P2.1",
+        "title": "Communicates choices and obtains consent for collection, use, retention, disclosure and disposal",
+        "group": "Privacy",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "P3.1",
+        "title": "Collects personal information consistent with privacy objectives",
+        "group": "Privacy",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "P3.2",
+        "title": "Obtains explicit consent where required",
+        "group": "Privacy",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "P4.1",
+        "title": "Limits use of personal information to identified purposes",
+        "group": "Privacy",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "P4.2",
+        "title": "Retains personal information consistent with privacy objectives",
+        "group": "Privacy",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "P4.3",
+        "title": "Securely disposes of personal information",
+        "group": "Privacy",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "P5.1",
+        "title": "Gives data subjects access to their personal information",
+        "group": "Privacy",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "P5.2",
+        "title": "Corrects, amends or appends personal information on request",
+        "group": "Privacy",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "P6.1",
+        "title": "Discloses personal information to third parties only with consent or as permitted",
+        "group": "Privacy",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "P6.2",
+        "title": "Keeps a record of authorized disclosures of personal information",
+        "group": "Privacy",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "P6.3",
+        "title": "Keeps a record of detected or reported unauthorized disclosures, including breaches",
+        "group": "Privacy",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "P6.4",
+        "title": "Obtains privacy commitments from vendors and third parties",
+        "group": "Privacy",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "P6.5",
+        "title": "Obtains commitments from vendors to report unauthorized disclosures",
+        "group": "Privacy",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "P6.6",
+        "title": "Notifies affected data subjects, regulators and others of breaches and incidents",
+        "group": "Privacy",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "P6.7",
+        "title": "Provides data subjects an accounting of personal information held and disclosed",
+        "group": "Privacy",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "P7.1",
+        "title": "Collects and maintains accurate, up-to-date, complete and relevant personal information",
+        "group": "Privacy",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      },
+      {
+        "framework": "soc2_tsc_2017",
+        "control_id": "P8.1",
+        "title": "Receives, addresses, resolves and communicates privacy inquiries, complaints and disputes",
+        "group": "Privacy",
+        "kind": "control",
+        "status": "not_assessed",
+        "checks": [],
+        "failing_checks": []
+      }
+    ]
+  },
+  "register": [
+    {
+      "rank": 1,
+      "risk_id": "R-001",
+      "check_id": "AWS-09",
+      "title": "Account level S3 Block Public Access enabled",
+      "statement": "Control gap: 'Account level S3 Block Public Access enabled' is not met. Publicly exposed buckets are a frequent cause of large data breaches.",
+      "source": "aws",
+      "owner": "Cloud Platform",
+      "likelihood": 4,
+      "impact": 5,
+      "score": 20,
+      "rating": "Critical",
+      "effort": "Low",
+      "breadth": 7,
+      "target_days": 30,
+      "observed": false,
+      "remediation": "Turn on all four account level S3 Block Public Access settings.",
+      "controls": {
+        "iso27001_2022": [
+          "A.8.3",
+          "A.8.12"
+        ],
+        "nist_csf_2_0": [
+          "PR.DS-01",
+          "PR.AA-05"
+        ],
+        "soc2_tsc_2017": [
+          "CC6.1",
+          "CC6.6",
+          "C1.1"
+        ]
+      }
+    },
+    {
+      "rank": 2,
+      "risk_id": "R-002",
+      "check_id": "GH-08",
+      "title": "No open critical or high severity Dependabot alerts",
+      "statement": "Control gap: 'No open critical or high severity Dependabot alerts' is not met. Known vulnerable dependencies with public exploits are actively targeted.",
+      "source": "github",
+      "owner": "Engineering",
+      "likelihood": 4,
+      "impact": 4,
+      "score": 16,
+      "rating": "High",
+      "effort": "Medium",
+      "breadth": 4,
+      "target_days": 60,
+      "observed": 3,
+      "remediation": "Upgrade or patch the affected packages; document risk acceptance for any exception.",
+      "controls": {
+        "iso27001_2022": [
+          "A.8.8"
+        ],
+        "nist_csf_2_0": [
+          "ID.RA-01",
+          "PR.PS-02"
+        ],
+        "soc2_tsc_2017": [
+          "CC7.1"
+        ]
+      }
+    },
+    {
+      "rank": 3,
+      "risk_id": "R-003",
+      "check_id": "AWS-03",
+      "title": "All IAM users with console access have MFA",
+      "statement": "Control gap: 'All IAM users with console access have MFA' is not met. Password only console access is vulnerable to phishing and credential reuse.",
+      "source": "aws",
+      "owner": "Cloud Platform",
+      "likelihood": 4,
+      "impact": 4,
+      "score": 16,
+      "rating": "High",
+      "effort": "Low",
+      "breadth": 3,
+      "target_days": 60,
+      "observed": 2,
+      "remediation": "Enforce MFA for every console user, or move users to IAM Identity Center with MFA.",
+      "controls": {
+        "iso27001_2022": [
+          "A.8.5"
+        ],
+        "nist_csf_2_0": [
+          "PR.AA-03"
+        ],
+        "soc2_tsc_2017": [
+          "CC6.1"
+        ]
+      }
+    },
+    {
+      "rank": 4,
+      "risk_id": "R-004",
+      "check_id": "AWS-13",
+      "title": "At least one AWS Backup plan exists",
+      "statement": "Control gap: 'At least one AWS Backup plan exists' is not met. Without managed backups, ransomware or accidental deletion can cause permanent data loss.",
+      "source": "aws",
+      "owner": "Cloud Platform",
+      "likelihood": 3,
+      "impact": 5,
+      "score": 15,
+      "rating": "High",
+      "effort": "Medium",
+      "breadth": 3,
+      "target_days": 60,
+      "observed": 0,
+      "remediation": "Create AWS Backup plans covering production data stores, with cross account copies.",
+      "controls": {
+        "iso27001_2022": [
+          "A.8.13"
+        ],
+        "nist_csf_2_0": [
+          "PR.DS-11"
+        ],
+        "soc2_tsc_2017": [
+          "A1.2"
+        ]
+      }
+    },
+    {
+      "rank": 5,
+      "risk_id": "R-005",
+      "check_id": "ATT-09",
+      "title": "All critical vendors reviewed in the last 12 months",
+      "statement": "Control gap: 'All critical vendors reviewed in the last 12 months' is not met. Third parties with access to data extend your attack surface.",
+      "source": "attestation",
+      "owner": "GRC / Security",
+      "likelihood": 3,
+      "impact": 4,
+      "score": 12,
+      "rating": "High",
+      "effort": "Medium",
+      "breadth": 6,
+      "target_days": 60,
+      "observed": 75,
+      "remediation": "Obtain SOC 2 or ISO 27001 reports or questionnaires for each critical vendor and track exceptions.",
+      "controls": {
+        "iso27001_2022": [
+          "A.5.19",
+          "A.5.20",
+          "A.5.22"
+        ],
+        "nist_csf_2_0": [
+          "GV.SC-07",
+          "GV.SC-04"
+        ],
+        "soc2_tsc_2017": [
+          "CC9.2"
+        ]
+      }
+    },
+    {
+      "rank": 6,
+      "risk_id": "R-006",
+      "check_id": "ATT-20",
+      "title": "Endpoints with disk encryption and EDR (95% or more)",
+      "statement": "Control gap: 'Endpoints with disk encryption and EDR (95% or more)' is not met. Lost or compromised laptops are a common source of data exposure.",
+      "source": "attestation",
+      "owner": "GRC / Security",
+      "likelihood": 3,
+      "impact": 4,
+      "score": 12,
+      "rating": "High",
+      "effort": "Medium",
+      "breadth": 6,
+      "target_days": 60,
+      "observed": 91,
+      "remediation": "Enforce disk encryption and endpoint detection through MDM and report non compliant devices.",
+      "controls": {
+        "iso27001_2022": [
+          "A.8.1",
+          "A.8.7"
+        ],
+        "nist_csf_2_0": [
+          "DE.CM-09",
+          "PR.PS-05"
+        ],
+        "soc2_tsc_2017": [
+          "CC6.8",
+          "CC6.1"
+        ]
+      }
+    },
+    {
+      "rank": 7,
+      "risk_id": "R-007",
+      "check_id": "GH-13",
+      "title": "Third party Actions pinned to a full commit SHA",
+      "statement": "Control gap: 'Third party Actions pinned to a full commit SHA' is not met. Mutable tags let a compromised upstream Action run arbitrary code in your pipeline.",
+      "source": "github",
+      "owner": "Engineering",
+      "likelihood": 3,
+      "impact": 4,
+      "score": 12,
+      "rating": "High",
+      "effort": "Low",
+      "breadth": 5,
+      "target_days": 60,
+      "observed": 9,
+      "remediation": "Pin every third party \"uses:\" reference to a 40 character commit SHA and let Dependabot update it.",
+      "controls": {
+        "iso27001_2022": [
+          "A.5.21"
+        ],
+        "nist_csf_2_0": [
+          "ID.RA-09",
+          "GV.SC-07"
+        ],
+        "soc2_tsc_2017": [
+          "CC9.2",
+          "CC8.1"
+        ]
+      }
+    },
+    {
+      "rank": 8,
+      "risk_id": "R-008",
+      "check_id": "GH-10",
+      "title": "No open critical or high severity code scanning alerts",
+      "statement": "Control gap: 'No open critical or high severity code scanning alerts' is not met. Unresolved high severity code findings indicate exploitable weaknesses.",
+      "source": "github",
+      "owner": "Engineering",
+      "likelihood": 3,
+      "impact": 4,
+      "score": 12,
+      "rating": "High",
+      "effort": "Medium",
+      "breadth": 5,
+      "target_days": 60,
+      "observed": 2,
+      "remediation": "Fix or formally dismiss (with justification) each open high or critical alert.",
+      "controls": {
+        "iso27001_2022": [
+          "A.8.28",
+          "A.8.8"
+        ],
+        "nist_csf_2_0": [
+          "ID.RA-01",
+          "PR.PS-06"
+        ],
+        "soc2_tsc_2017": [
+          "CC7.1"
+        ]
+      }
+    },
+    {
+      "rank": 9,
+      "risk_id": "R-009",
+      "check_id": "ATT-06",
+      "title": "Business continuity and disaster recovery test in the last 12 months",
+      "statement": "Control gap: 'Business continuity and disaster recovery test in the last 12 months' is not met. Recovery objectives are only credible if restores have been demonstrated.",
+      "source": "attestation",
+      "owner": "GRC / Security",
+      "likelihood": 2,
+      "impact": 5,
+      "score": 10,
+      "rating": "High",
+      "effort": "Medium",
+      "breadth": 9,
+      "target_days": 60,
+      "observed": "2025-07-02",
+      "remediation": "Perform a documented restore and failover test against RTO and RPO targets.",
+      "controls": {
+        "iso27001_2022": [
+          "A.5.29",
+          "A.5.30",
+          "A.8.14"
+        ],
+        "nist_csf_2_0": [
+          "PR.DS-11",
+          "PR.IR-03",
+          "ID.IM-02"
+        ],
+        "soc2_tsc_2017": [
+          "A1.3",
+          "CC7.5",
+          "CC9.1"
+        ]
+      }
+    },
+    {
+      "rank": 10,
+      "risk_id": "R-010",
+      "check_id": "ATT-02",
+      "title": "Security awareness training completed by 95% or more of staff",
+      "statement": "Control gap: 'Security awareness training completed by 95% or more of staff' is not met. Untrained staff are more likely to fall for phishing and mishandle data.",
+      "source": "attestation",
+      "owner": "GRC / Security",
+      "likelihood": 3,
+      "impact": 3,
+      "score": 9,
+      "rating": "Medium",
+      "effort": "Low",
+      "breadth": 6,
+      "target_days": 90,
+      "observed": 88,
+      "remediation": "Assign annual training, track completion and escalate overdue staff.",
+      "controls": {
+        "iso27001_2022": [
+          "A.6.3",
+          "7.3"
+        ],
+        "nist_csf_2_0": [
+          "PR.AT-01",
+          "PR.AT-02"
+        ],
+        "soc2_tsc_2017": [
+          "CC1.4",
+          "CC2.2"
+        ]
+      }
+    },
+    {
+      "rank": 11,
+      "risk_id": "R-011",
+      "check_id": "AWS-05",
+      "title": "No active access keys older than 90 days",
+      "statement": "Control gap: 'No active access keys older than 90 days' is not met. Long lived keys increase the window of exposure if leaked.",
+      "source": "aws",
+      "owner": "Cloud Platform",
+      "likelihood": 3,
+      "impact": 3,
+      "score": 9,
+      "rating": "Medium",
+      "effort": "Low",
+      "breadth": 5,
+      "target_days": 90,
+      "observed": 5,
+      "remediation": "Rotate or delete access keys older than 90 days; prefer short lived role credentials.",
+      "controls": {
+        "iso27001_2022": [
+          "A.5.17",
+          "A.5.18"
+        ],
+        "nist_csf_2_0": [
+          "PR.AA-01"
+        ],
+        "soc2_tsc_2017": [
+          "CC6.1",
+          "CC6.2"
+        ]
+      }
+    },
+    {
+      "rank": 12,
+      "risk_id": "R-012",
+      "check_id": "GH-12",
+      "title": "Workflows declare least privilege token permissions",
+      "statement": "Control gap: 'Workflows declare least privilege token permissions' is not met. Workflows without an explicit permissions block inherit the default token scope, which may be write-all.",
+      "source": "github",
+      "owner": "Engineering",
+      "likelihood": 3,
+      "impact": 3,
+      "score": 9,
+      "rating": "Medium",
+      "effort": "Low",
+      "breadth": 4,
+      "target_days": 90,
+      "observed": 4,
+      "remediation": "Add a top level \"permissions:\" block (for example \"contents: read\") to every workflow.",
+      "controls": {
+        "iso27001_2022": [
+          "A.8.2",
+          "A.5.15"
+        ],
+        "nist_csf_2_0": [
+          "PR.AA-05"
+        ],
+        "soc2_tsc_2017": [
+          "CC6.3"
+        ]
+      }
+    },
+    {
+      "rank": 13,
+      "risk_id": "R-013",
+      "check_id": "ATT-12",
+      "title": "Internal audit or independent review in the last 12 months",
+      "statement": "Control gap: 'Internal audit or independent review in the last 12 months' is not met. Independent review verifies that controls operate as designed.",
+      "source": "attestation",
+      "owner": "GRC / Security",
+      "likelihood": 2,
+      "impact": 3,
+      "score": 6,
+      "rating": "Medium",
+      "effort": "Medium",
+      "breadth": 5,
+      "target_days": 90,
+      "observed": "2025-07-02",
+      "remediation": "Schedule an internal audit covering the ISMS scope and track findings to closure.",
+      "controls": {
+        "iso27001_2022": [
+          "A.5.35",
+          "9.2"
+        ],
+        "nist_csf_2_0": [
+          "ID.IM-01"
+        ],
+        "soc2_tsc_2017": [
+          "CC4.1",
+          "CC4.2"
+        ]
+      }
+    },
+    {
+      "rank": 14,
+      "risk_id": "R-014",
+      "check_id": "AWS-07",
+      "title": "CloudTrail log file validation enabled",
+      "statement": "Control gap: 'CloudTrail log file validation enabled' is not met. Log integrity validation detects tampering with audit records.",
+      "source": "aws",
+      "owner": "Cloud Platform",
+      "likelihood": 2,
+      "impact": 3,
+      "score": 6,
+      "rating": "Medium",
+      "effort": "Low",
+      "breadth": 4,
+      "target_days": 90,
+      "observed": false,
+      "remediation": "Enable log file validation on every trail.",
+      "controls": {
+        "iso27001_2022": [
+          "A.8.15"
+        ],
+        "nist_csf_2_0": [
+          "PR.PS-04",
+          "PR.DS-01"
+        ],
+        "soc2_tsc_2017": [
+          "CC7.2"
+        ]
+      }
+    },
+    {
+      "rank": 15,
+      "risk_id": "R-015",
+      "check_id": "GH-14",
+      "title": "Recent commits are cryptographically signed (80% or more)",
+      "statement": "Control gap: 'Recent commits are cryptographically signed (80% or more)' is not met. Signed commits provide integrity and attribution for source changes.",
+      "source": "github",
+      "owner": "Engineering",
+      "likelihood": 2,
+      "impact": 3,
+      "score": 6,
+      "rating": "Medium",
+      "effort": "Medium",
+      "breadth": 4,
+      "target_days": 90,
+      "observed": 0.34,
+      "remediation": "Require signed commits in the branch ruleset and enable vigilant mode for contributors.",
+      "controls": {
+        "iso27001_2022": [
+          "A.8.4",
+          "A.8.24"
+        ],
+        "nist_csf_2_0": [
+          "ID.RA-09"
+        ],
+        "soc2_tsc_2017": [
+          "CC8.1"
+        ]
+      }
+    },
+    {
+      "rank": 16,
+      "risk_id": "R-016",
+      "check_id": "AWS-04",
+      "title": "IAM password policy requires 14 or more characters",
+      "statement": "Control gap: 'IAM password policy requires 14 or more characters' is not met. Length is the strongest predictor of password resistance to guessing.",
+      "source": "aws",
+      "owner": "Cloud Platform",
+      "likelihood": 2,
+      "impact": 3,
+      "score": 6,
+      "rating": "Medium",
+      "effort": "Low",
+      "breadth": 3,
+      "target_days": 90,
+      "observed": 8,
+      "remediation": "Set the account password policy minimum length to at least 14 (CIS AWS Foundations recommendation).",
+      "controls": {
+        "iso27001_2022": [
+          "A.5.17"
+        ],
+        "nist_csf_2_0": [
+          "PR.AA-01"
+        ],
+        "soc2_tsc_2017": [
+          "CC6.1"
+        ]
+      }
+    }
+  ],
+  "evidence_gaps": [
+    {
+      "check_id": "ATT-19",
+      "title": "Threat intelligence sources monitored",
+      "source": "attestation",
+      "reason": "evidence not collected",
+      "controls": 4
+    },
+    {
+      "check_id": "ATT-21",
+      "title": "Capacity and availability monitoring with alerting in place",
+      "source": "attestation",
+      "reason": "evidence not collected",
+      "controls": 3
+    }
+  ],
+  "type2": {
+    "period_start": "2025-12-28",
+    "period_end": "2026-11-29",
+    "snapshots": 12,
+    "timeline": [
+      {
+        "date": "2025-12-28",
+        "score": 0.5833333333333334,
+        "coverage": 0.4918032786885246
+      },
+      {
+        "date": "2026-01-28",
+        "score": 0.5833333333333334,
+        "coverage": 0.4918032786885246
+      },
+      {
+        "date": "2026-02-28",
+        "score": 0.5833333333333334,
+        "coverage": 0.4918032786885246
+      },
+      {
+        "date": "2026-03-28",
+        "score": 0.6166666666666667,
+        "coverage": 0.4918032786885246
+      },
+      {
+        "date": "2026-04-28",
+        "score": 0.6166666666666667,
+        "coverage": 0.4918032786885246
+      },
+      {
+        "date": "2026-05-28",
+        "score": 0.6666666666666666,
+        "coverage": 0.4918032786885246
+      },
+      {
+        "date": "2026-06-28",
+        "score": 0.6666666666666666,
+        "coverage": 0.4918032786885246
+      },
+      {
+        "date": "2026-07-28",
+        "score": 0.7,
+        "coverage": 0.4918032786885246
+      },
+      {
+        "date": "2026-08-28",
+        "score": 0.6833333333333333,
+        "coverage": 0.4918032786885246
+      },
+      {
+        "date": "2026-09-28",
+        "score": 0.6833333333333333,
+        "coverage": 0.4918032786885246
+      },
+      {
+        "date": "2026-10-28",
+        "score": 0.6333333333333333,
+        "coverage": 0.4918032786885246
+      },
+      {
+        "date": "2026-11-29",
+        "score": 0.5833333333333334,
+        "coverage": 0.4918032786885246
+      }
+    ],
+    "controls": {
+      "CC1.1": {
+        "group": "Security",
+        "category": "CC1",
+        "assessed_periods": 0,
+        "exceptions": 0,
+        "effective": false,
+        "pass_rate": null
+      },
+      "CC1.2": {
+        "group": "Security",
+        "category": "CC1",
+        "assessed_periods": 12,
+        "exceptions": 0,
+        "effective": true,
+        "pass_rate": 1.0
+      },
+      "CC1.3": {
+        "group": "Security",
+        "category": "CC1",
+        "assessed_periods": 12,
+        "exceptions": 0,
+        "effective": true,
+        "pass_rate": 1.0
+      },
+      "CC1.4": {
+        "group": "Security",
+        "category": "CC1",
+        "assessed_periods": 12,
+        "exceptions": 1,
+        "effective": false,
+        "pass_rate": 0.9166666666666666
+      },
+      "CC1.5": {
+        "group": "Security",
+        "category": "CC1",
+        "assessed_periods": 0,
+        "exceptions": 0,
+        "effective": false,
+        "pass_rate": null
+      },
+      "CC2.1": {
+        "group": "Security",
+        "category": "CC2",
+        "assessed_periods": 0,
+        "exceptions": 0,
+        "effective": false,
+        "pass_rate": null
+      },
+      "CC2.2": {
+        "group": "Security",
+        "category": "CC2",
+        "assessed_periods": 12,
+        "exceptions": 1,
+        "effective": false,
+        "pass_rate": 0.9166666666666666
+      },
+      "CC2.3": {
+        "group": "Security",
+        "category": "CC2",
+        "assessed_periods": 12,
+        "exceptions": 0,
+        "effective": true,
+        "pass_rate": 1.0
+      },
+      "CC3.1": {
+        "group": "Security",
+        "category": "CC3",
+        "assessed_periods": 12,
+        "exceptions": 0,
+        "effective": true,
+        "pass_rate": 1.0
+      },
+      "CC3.2": {
+        "group": "Security",
+        "category": "CC3",
+        "assessed_periods": 12,
+        "exceptions": 0,
+        "effective": true,
+        "pass_rate": 1.0
+      },
+      "CC3.3": {
+        "group": "Security",
+        "category": "CC3",
+        "assessed_periods": 0,
+        "exceptions": 0,
+        "effective": false,
+        "pass_rate": null
+      },
+      "CC3.4": {
+        "group": "Security",
+        "category": "CC3",
+        "assessed_periods": 0,
+        "exceptions": 0,
+        "effective": false,
+        "pass_rate": null
+      },
+      "CC4.1": {
+        "group": "Security",
+        "category": "CC4",
+        "assessed_periods": 12,
+        "exceptions": 12,
+        "effective": false,
+        "pass_rate": 0.0
+      },
+      "CC4.2": {
+        "group": "Security",
+        "category": "CC4",
+        "assessed_periods": 12,
+        "exceptions": 12,
+        "effective": false,
+        "pass_rate": 0.0
+      },
+      "CC5.1": {
+        "group": "Security",
+        "category": "CC5",
+        "assessed_periods": 0,
+        "exceptions": 0,
+        "effective": false,
+        "pass_rate": null
+      },
+      "CC5.2": {
+        "group": "Security",
+        "category": "CC5",
+        "assessed_periods": 12,
+        "exceptions": 3,
+        "effective": false,
+        "pass_rate": 0.75
+      },
+      "CC5.3": {
+        "group": "Security",
+        "category": "CC5",
+        "assessed_periods": 12,
+        "exceptions": 0,
+        "effective": true,
+        "pass_rate": 1.0
+      },
+      "CC6.1": {
+        "group": "Security",
+        "category": "CC6",
+        "assessed_periods": 12,
+        "exceptions": 12,
+        "effective": false,
+        "pass_rate": 0.0
+      },
+      "CC6.2": {
+        "group": "Security",
+        "category": "CC6",
+        "assessed_periods": 12,
+        "exceptions": 12,
+        "effective": false,
+        "pass_rate": 0.0
+      },
+      "CC6.3": {
+        "group": "Security",
+        "category": "CC6",
+        "assessed_periods": 12,
+        "exceptions": 12,
+        "effective": false,
+        "pass_rate": 0.0
+      },
+      "CC6.4": {
+        "group": "Security",
+        "category": "CC6",
+        "assessed_periods": 12,
+        "exceptions": 0,
+        "effective": true,
+        "pass_rate": 1.0
+      },
+      "CC6.5": {
+        "group": "Security",
+        "category": "CC6",
+        "assessed_periods": 0,
+        "exceptions": 0,
+        "effective": false,
+        "pass_rate": null
+      },
+      "CC6.6": {
+        "group": "Security",
+        "category": "CC6",
+        "assessed_periods": 12,
+        "exceptions": 7,
+        "effective": false,
+        "pass_rate": 0.4166666666666667
+      },
+      "CC6.7": {
+        "group": "Security",
+        "category": "CC6",
+        "assessed_periods": 12,
+        "exceptions": 0,
+        "effective": true,
+        "pass_rate": 1.0
+      },
+      "CC6.8": {
+        "group": "Security",
+        "category": "CC6",
+        "assessed_periods": 12,
+        "exceptions": 12,
+        "effective": false,
+        "pass_rate": 0.0
+      },
+      "CC7.1": {
+        "group": "Security",
+        "category": "CC7",
+        "assessed_periods": 12,
+        "exceptions": 4,
+        "effective": false,
+        "pass_rate": 0.6666666666666666
+      },
+      "CC7.2": {
+        "group": "Security",
+        "category": "CC7",
+        "assessed_periods": 12,
+        "exceptions": 12,
+        "effective": false,
+        "pass_rate": 0.0
+      },
+      "CC7.3": {
+        "group": "Security",
+        "category": "CC7",
+        "assessed_periods": 12,
+        "exceptions": 7,
+        "effective": false,
+        "pass_rate": 0.4166666666666667
+      },
+      "CC7.4": {
+        "group": "Security",
+        "category": "CC7",
+        "assessed_periods": 12,
+        "exceptions": 7,
+        "effective": false,
+        "pass_rate": 0.4166666666666667
+      },
+      "CC7.5": {
+        "group": "Security",
+        "category": "CC7",
+        "assessed_periods": 12,
+        "exceptions": 12,
+        "effective": false,
+        "pass_rate": 0.0
+      },
+      "CC8.1": {
+        "group": "Security",
+        "category": "CC8",
+        "assessed_periods": 12,
+        "exceptions": 12,
+        "effective": false,
+        "pass_rate": 0.0
+      },
+      "CC9.1": {
+        "group": "Security",
+        "category": "CC9",
+        "assessed_periods": 12,
+        "exceptions": 12,
+        "effective": false,
+        "pass_rate": 0.0
+      },
+      "CC9.2": {
+        "group": "Security",
+        "category": "CC9",
+        "assessed_periods": 12,
+        "exceptions": 12,
+        "effective": false,
+        "pass_rate": 0.0
+      },
+      "A1.1": {
+        "group": "Availability",
+        "category": "A1",
+        "assessed_periods": 0,
+        "exceptions": 0,
+        "effective": false,
+        "pass_rate": null
+      },
+      "A1.2": {
+        "group": "Availability",
+        "category": "A1",
+        "assessed_periods": 12,
+        "exceptions": 12,
+        "effective": false,
+        "pass_rate": 0.0
+      },
+      "A1.3": {
+        "group": "Availability",
+        "category": "A1",
+        "assessed_periods": 12,
+        "exceptions": 12,
+        "effective": false,
+        "pass_rate": 0.0
+      },
+      "C1.1": {
+        "group": "Confidentiality",
+        "category": "C1",
+        "assessed_periods": 12,
+        "exceptions": 7,
+        "effective": false,
+        "pass_rate": 0.4166666666666667
+      },
+      "C1.2": {
+        "group": "Confidentiality",
+        "category": "C1",
+        "assessed_periods": 0,
+        "exceptions": 0,
+        "effective": false,
+        "pass_rate": null
+      },
+      "PI1.1": {
+        "group": "Processing Integrity",
+        "category": "PI1",
+        "assessed_periods": 0,
+        "exceptions": 0,
+        "effective": false,
+        "pass_rate": null
+      },
+      "PI1.2": {
+        "group": "Processing Integrity",
+        "category": "PI1",
+        "assessed_periods": 0,
+        "exceptions": 0,
+        "effective": false,
+        "pass_rate": null
+      },
+      "PI1.3": {
+        "group": "Processing Integrity",
+        "category": "PI1",
+        "assessed_periods": 0,
+        "exceptions": 0,
+        "effective": false,
+        "pass_rate": null
+      },
+      "PI1.4": {
+        "group": "Processing Integrity",
+        "category": "PI1",
+        "assessed_periods": 0,
+        "exceptions": 0,
+        "effective": false,
+        "pass_rate": null
+      },
+      "PI1.5": {
+        "group": "Processing Integrity",
+        "category": "PI1",
+        "assessed_periods": 0,
+        "exceptions": 0,
+        "effective": false,
+        "pass_rate": null
+      },
+      "P1.1": {
+        "group": "Privacy",
+        "category": "P1",
+        "assessed_periods": 12,
+        "exceptions": 0,
+        "effective": true,
+        "pass_rate": 1.0
+      },
+      "P2.1": {
+        "group": "Privacy",
+        "category": "P2",
+        "assessed_periods": 0,
+        "exceptions": 0,
+        "effective": false,
+        "pass_rate": null
+      },
+      "P3.1": {
+        "group": "Privacy",
+        "category": "P3",
+        "assessed_periods": 0,
+        "exceptions": 0,
+        "effective": false,
+        "pass_rate": null
+      },
+      "P3.2": {
+        "group": "Privacy",
+        "category": "P3",
+        "assessed_periods": 0,
+        "exceptions": 0,
+        "effective": false,
+        "pass_rate": null
+      },
+      "P4.1": {
+        "group": "Privacy",
+        "category": "P4",
+        "assessed_periods": 0,
+        "exceptions": 0,
+        "effective": false,
+        "pass_rate": null
+      },
+      "P4.2": {
+        "group": "Privacy",
+        "category": "P4",
+        "assessed_periods": 0,
+        "exceptions": 0,
+        "effective": false,
+        "pass_rate": null
+      },
+      "P4.3": {
+        "group": "Privacy",
+        "category": "P4",
+        "assessed_periods": 0,
+        "exceptions": 0,
+        "effective": false,
+        "pass_rate": null
+      },
+      "P5.1": {
+        "group": "Privacy",
+        "category": "P5",
+        "assessed_periods": 0,
+        "exceptions": 0,
+        "effective": false,
+        "pass_rate": null
+      },
+      "P5.2": {
+        "group": "Privacy",
+        "category": "P5",
+        "assessed_periods": 0,
+        "exceptions": 0,
+        "effective": false,
+        "pass_rate": null
+      },
+      "P6.1": {
+        "group": "Privacy",
+        "category": "P6",
+        "assessed_periods": 0,
+        "exceptions": 0,
+        "effective": false,
+        "pass_rate": null
+      },
+      "P6.2": {
+        "group": "Privacy",
+        "category": "P6",
+        "assessed_periods": 0,
+        "exceptions": 0,
+        "effective": false,
+        "pass_rate": null
+      },
+      "P6.3": {
+        "group": "Privacy",
+        "category": "P6",
+        "assessed_periods": 0,
+        "exceptions": 0,
+        "effective": false,
+        "pass_rate": null
+      },
+      "P6.4": {
+        "group": "Privacy",
+        "category": "P6",
+        "assessed_periods": 0,
+        "exceptions": 0,
+        "effective": false,
+        "pass_rate": null
+      },
+      "P6.5": {
+        "group": "Privacy",
+        "category": "P6",
+        "assessed_periods": 0,
+        "exceptions": 0,
+        "effective": false,
+        "pass_rate": null
+      },
+      "P6.6": {
+        "group": "Privacy",
+        "category": "P6",
+        "assessed_periods": 0,
+        "exceptions": 0,
+        "effective": false,
+        "pass_rate": null
+      },
+      "P6.7": {
+        "group": "Privacy",
+        "category": "P6",
+        "assessed_periods": 0,
+        "exceptions": 0,
+        "effective": false,
+        "pass_rate": null
+      },
+      "P7.1": {
+        "group": "Privacy",
+        "category": "P7",
+        "assessed_periods": 0,
+        "exceptions": 0,
+        "effective": false,
+        "pass_rate": null
+      },
+      "P8.1": {
+        "group": "Privacy",
+        "category": "P8",
+        "assessed_periods": 0,
+        "exceptions": 0,
+        "effective": false,
+        "pass_rate": null
+      }
+    }
+  },
+  "timelines": {
+    "iso27001_2022": [
+      {
+        "date": "2025-12-28",
+        "score": 0.6470588235294118,
+        "coverage": 0.5483870967741935
+      },
+      {
+        "date": "2026-01-28",
+        "score": 0.6470588235294118,
+        "coverage": 0.5483870967741935
+      },
+      {
+        "date": "2026-02-28",
+        "score": 0.6470588235294118,
+        "coverage": 0.5483870967741935
+      },
+      {
+        "date": "2026-03-28",
+        "score": 0.6862745098039216,
+        "coverage": 0.5483870967741935
+      },
+      {
+        "date": "2026-04-28",
+        "score": 0.696078431372549,
+        "coverage": 0.5483870967741935
+      },
+      {
+        "date": "2026-05-28",
+        "score": 0.7254901960784313,
+        "coverage": 0.5483870967741935
+      },
+      {
+        "date": "2026-06-28",
+        "score": 0.7254901960784313,
+        "coverage": 0.5483870967741935
+      },
+      {
+        "date": "2026-07-28",
+        "score": 0.7647058823529411,
+        "coverage": 0.5483870967741935
+      },
+      {
+        "date": "2026-08-28",
+        "score": 0.7647058823529411,
+        "coverage": 0.5483870967741935
+      },
+      {
+        "date": "2026-09-28",
+        "score": 0.7058823529411765,
+        "coverage": 0.5483870967741935
+      },
+      {
+        "date": "2026-10-28",
+        "score": 0.6666666666666666,
+        "coverage": 0.5483870967741935
+      },
+      {
+        "date": "2026-11-29",
+        "score": 0.6372549019607843,
+        "coverage": 0.5483870967741935
+      }
+    ],
+    "nist_csf_2_0": [
+      {
+        "date": "2025-12-28",
+        "score": 0.7613636363636364,
+        "coverage": 0.41509433962264153
+      },
+      {
+        "date": "2026-01-28",
+        "score": 0.7613636363636364,
+        "coverage": 0.41509433962264153
+      },
+      {
+        "date": "2026-02-28",
+        "score": 0.7613636363636364,
+        "coverage": 0.41509433962264153
+      },
+      {
+        "date": "2026-03-28",
+        "score": 0.7727272727272727,
+        "coverage": 0.41509433962264153
+      },
+      {
+        "date": "2026-04-28",
+        "score": 0.7840909090909091,
+        "coverage": 0.41509433962264153
+      },
+      {
+        "date": "2026-05-28",
+        "score": 0.7840909090909091,
+        "coverage": 0.41509433962264153
+      },
+      {
+        "date": "2026-06-28",
+        "score": 0.7727272727272727,
+        "coverage": 0.41509433962264153
+      },
+      {
+        "date": "2026-07-28",
+        "score": 0.7954545454545454,
+        "coverage": 0.41509433962264153
+      },
+      {
+        "date": "2026-08-28",
+        "score": 0.7840909090909091,
+        "coverage": 0.41509433962264153
+      },
+      {
+        "date": "2026-09-28",
+        "score": 0.7613636363636364,
+        "coverage": 0.41509433962264153
+      },
+      {
+        "date": "2026-10-28",
+        "score": 0.75,
+        "coverage": 0.41509433962264153
+      },
+      {
+        "date": "2026-11-29",
+        "score": 0.6931818181818182,
+        "coverage": 0.41509433962264153
+      }
+    ],
+    "soc2_tsc_2017": [
+      {
+        "date": "2025-12-28",
+        "score": 0.5833333333333334,
+        "coverage": 0.4918032786885246
+      },
+      {
+        "date": "2026-01-28",
+        "score": 0.5833333333333334,
+        "coverage": 0.4918032786885246
+      },
+      {
+        "date": "2026-02-28",
+        "score": 0.5833333333333334,
+        "coverage": 0.4918032786885246
+      },
+      {
+        "date": "2026-03-28",
+        "score": 0.6166666666666667,
+        "coverage": 0.4918032786885246
+      },
+      {
+        "date": "2026-04-28",
+        "score": 0.6166666666666667,
+        "coverage": 0.4918032786885246
+      },
+      {
+        "date": "2026-05-28",
+        "score": 0.6666666666666666,
+        "coverage": 0.4918032786885246
+      },
+      {
+        "date": "2026-06-28",
+        "score": 0.6666666666666666,
+        "coverage": 0.4918032786885246
+      },
+      {
+        "date": "2026-07-28",
+        "score": 0.7,
+        "coverage": 0.4918032786885246
+      },
+      {
+        "date": "2026-08-28",
+        "score": 0.6833333333333333,
+        "coverage": 0.4918032786885246
+      },
+      {
+        "date": "2026-09-28",
+        "score": 0.6833333333333333,
+        "coverage": 0.4918032786885246
+      },
+      {
+        "date": "2026-10-28",
+        "score": 0.6333333333333333,
+        "coverage": 0.4918032786885246
+      },
+      {
+        "date": "2026-11-29",
+        "score": 0.5833333333333334,
+        "coverage": 0.4918032786885246
+      }
+    ]
+  },
+  "narrative_markdown": "## Executive summary\n\nAutomated assessment results: ISO/IEC 27001:2022 64% of assessed controls met (51/93 assessed, 55% coverage); NIST CSF 2.0 69% of assessed controls met (44/106 assessed, 42% coverage); SOC 2 (TSC 2017) 58% of assessed controls met (30/61 assessed, 49% coverage).\nThe risk register holds 16 open risks (1 critical, 8 high, 7 medium).\nThe first priority is R-001: Account level S3 Block Public Access enabled (score 20, Critical).\nControls without automated evidence are reported as not assessed and need manual evidence; this report does not replace an ISO/IEC 27001 certification audit or a SOC 2 examination by a licensed CPA firm.\n\n## Top priorities\n\n1. **R-001 Account level S3 Block Public Access enabled** (Critical, score 20, affects 7 controls, effort low). First step: Turn on all four account level S3 Block Public Access settings.\n2. **R-002 No open critical or high severity Dependabot alerts** (High, score 16, affects 4 controls, effort medium). First step: Upgrade or patch the affected packages; document risk acceptance for any exception.\n3. **R-003 All IAM users with console access have MFA** (High, score 16, affects 3 controls, effort low). First step: Enforce MFA for every console user, or move users to IAM Identity Center with MFA.\n4. **R-004 At least one AWS Backup plan exists** (High, score 15, affects 3 controls, effort medium). First step: Create AWS Backup plans covering production data stores, with cross account copies.\n5. **R-005 All critical vendors reviewed in the last 12 months** (High, score 12, affects 6 controls, effort medium). First step: Obtain SOC 2 or ISO 27001 reports or questionnaires for each critical vendor and track exceptions.\n\n## Framework observations\n\n**ISO/IEC 27001:2022:** 27 compliant, 11 partial, 13 non compliant and 42 not assessed of 93 controls.\n\n**NIST CSF 2.0:** 25 compliant, 11 partial, 8 non compliant and 62 not assessed of 106 controls.\n\n**SOC 2 (TSC 2017):** 12 compliant, 11 partial, 7 non compliant and 31 not assessed of 61 controls.\n\n**SOC 2 Type II period view (2025-12-28 to 2026-11-29, 12 snapshots):** 9 criteria operated without exceptions; 21 had at least one exception.\n\n## Evidence gaps\n\n- ATT-19 Threat intelligence sources monitored: evidence not collected\n- ATT-21 Capacity and availability monitoring with alerting in place: evidence not collected",
+  "narrative_engine": "deterministic",
+  "charts": {
+    "framework_scores": "charts/framework_scores.png",
+    "control_status": "charts/control_status.png",
+    "iso_themes": "charts/iso_themes.png",
+    "csf_functions": "charts/csf_functions.png",
+    "soc2_series": "charts/soc2_series.png",
+    "risk_heatmap": "charts/risk_heatmap.png",
+    "risk_ranking": "charts/risk_ranking.png",
+    "check_results": "charts/check_results.png",
+    "posture_trend": "charts/posture_trend.png",
+    "soc2_type2": "charts/soc2_type2.png"
+  }
+}

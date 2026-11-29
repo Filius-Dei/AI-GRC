@@ -1,0 +1,46 @@
+# Organizational evidence that cannot be read from a platform API.
+# Copy this file, fill in real values, and keep the referenced evidence
+# (approval records, training exports, test reports) in your evidence repository.
+#
+# A value can be given directly, or as {value: ..., evidence_ref: ...}
+# so that every attestation points at the record an auditor would sample.
+# Dates use ISO 8601 (YYYY-MM-DD).
+
+attestations:
+  policy:
+    infosec_policy_approved: {value: 2026-03-14, evidence_ref: "Board minutes 2026-03, item 4"}
+  people:
+    training_completion_pct: {value: 97, evidence_ref: "LMS export 2026-11-01"}
+    background_check_pct: 100
+  risk:
+    last_assessment: 2026-05-20
+    threat_intel_monitored: true
+  ir:
+    last_tabletop: 2026-09-10
+    incident_records_complete_pct: 100
+  bcdr:
+    last_test: 2026-06-02
+  access:
+    last_review: 2026-10-15
+    offboarding_within_sla_pct: 100
+  vendor:
+    critical_reviewed_pct: 100
+    cloud_provider_reports_reviewed: 2026-04-30
+  assets:
+    inventory_reviewed: 2026-08-01
+  data:
+    classification_policy: true
+  governance:
+    last_internal_audit: 2026-07-22
+    last_management_review: 2026-08-15
+    security_owner_designated: true
+  testing:
+    last_pentest: 2026-02-11
+  privacy:
+    notice_reviewed: 2026-01-30
+  crypto:
+    tls_standard_enforced: true
+  endpoint:
+    protected_pct: 98
+  availability:
+    capacity_monitoring: true
