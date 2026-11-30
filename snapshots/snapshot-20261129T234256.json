@@ -1,0 +1,34 @@
+{
+  "collected_at": "2026-11-29T23:42:56+00:00",
+  "errors": {
+    "github.code_scanning.open_critical_high": "code scanning not enabled",
+    "github.dependabot.open_critical_high": "HTTP 403: Dependabot alerts are disabled for this repository.",
+    "github.org.two_factor_required": "repository is owned by a personal account; organization 2FA policy not applicable",
+    "github.secret_scanning.enabled": "security_and_analysis not visible to this token"
+  },
+  "evidence": {
+    "github.code_scanning.enabled": false,
+    "github.commits.sampled": 2,
+    "github.commits.signed_ratio": 0.0,
+    "github.default_branch.force_push_blocked": false,
+    "github.default_branch.protected": false,
+    "github.default_branch.required_approvals": 0,
+    "github.default_branch.required_status_checks": false,
+    "github.files.codeowners": true,
+    "github.files.dependabot_config": true,
+    "github.files.license": true,
+    "github.files.security_policy": true,
+    "github.repo.full_name": "Filius-Dei/AI-GRC",
+    "github.repo.visibility": "public",
+    "github.workflows.count": 2,
+    "github.workflows.missing_permissions": 0,
+    "github.workflows.unpinned_actions": 0
+  },
+  "organization": "Filius-Dei/AI-GRC (live self-assessment)",
+  "schema": "ai-grc/evidence-snapshot/v1",
+  "subject": {
+    "default_branch": "main",
+    "github_repo": "Filius-Dei/AI-GRC"
+  },
+  "synthetic": false
+}
